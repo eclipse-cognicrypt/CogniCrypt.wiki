@@ -15,11 +15,15 @@
 *From September 1st for 3 weeks lisa is unavailable
  
 ### Presentation by TI Group
+
 ### Discussion about TI Group presentation
-*In clafer file: take input from the user by giving options(Algorithm from JCA or custom library)                                                    
+
+*In clafer file: take input from the user by giving options(Algorithm from JCA or custom library)  
+                                                  
 *XSL file: For JCA algorithms  the  whole code is taken from the XSL file so user don not want to type the code.
 
 ### August meeting day fixed
+
 * Tuesday 9 am every week.
 
 
