@@ -4,18 +4,22 @@
 
 ### Template
 
-* Minute taker: ___
+* Minute taker: __Anan_
+* Attendees outside the SICS project group: Sneha, Patrick
 * Absentees: ___
 
-### Topic 1
-* item 1
-* item 2
-* item 3
+### Dates in which stefan and lisa are availability
+*August 13th to September 15th Stefan is unavailable
+*From September 1st for 3 weeks lisa is unavailable
+ 
+### Presentation by TI Group
+### Discussion about TI Group presentation
+*In clafer file: take input from the user by giving options(Algorithm from JCA or custom library)                                                    
+*XSL file: For JCA algorithms  the  whole code is taken from the XSL file so user don not want to type the code.
 
-### Topic 2
-* item 1
-* item 2
-* item 3
+### August meeting day fixed
+* Tuesday 9 am every week.
+
 
 ---
 
