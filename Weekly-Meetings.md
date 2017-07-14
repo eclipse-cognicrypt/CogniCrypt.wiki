@@ -1,5 +1,24 @@
 # Weekly meetings
 
+## July 14th, 2017
+
+### Template
+
+* Minute taker: ___
+* Absentees: ___
+
+### Topic 1
+* item 1
+* item 2
+* item 3
+
+### Topic 2
+* item 1
+* item 2
+* item 3
+
+---
+
 ## July 7th, 2017
 
 * Minute taker: Rajiv
@@ -23,20 +42,3 @@ The UI should
 ### Split into subgroups to discuss assigned issues with Stefan.
 
 ---
-
-## July 7th, 2017
-
-### Template
-
-* Minute taker: ___
-* Absentees: ___
-
-### Topic 1
-* item 1
-* item 2
-* item 3
-
-### Topic 2
-* item 1
-* item 2
-* item 3
