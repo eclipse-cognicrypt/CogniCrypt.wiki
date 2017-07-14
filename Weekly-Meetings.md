@@ -9,7 +9,9 @@
 * Absentees: ___
 
 ### Dates in which stefan and lisa are availability
+
 *August 13th to September 15th Stefan is unavailable
+
 *From September 1st for 3 weeks lisa is unavailable
  
 ### Presentation by TI Group
