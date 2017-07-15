@@ -10,8 +10,8 @@
 
 ### Dates in which stefan and lisa are availability
 
-*August 13th to September 15th Stefan is not in Paderborn
-*From September 1st for 3 months lisa is unavailable
+* August 13th to September 15th Stefan is not in Paderborn
+* From September 1st for 3 months lisa is unavailable
 
   * August 15th & 29th Lisa will handle meeting, Stefan patched in through Skype
   * August 22snd either handled by Lisa alone or cancelled
