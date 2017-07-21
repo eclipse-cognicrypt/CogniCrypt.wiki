@@ -18,7 +18,7 @@
 
 * Decide when intermediate UI study to be done for all the groups.
 
-* User study tip
+* User study tip-
 
  * what do you want to find out?
  * What do you want to measure?
@@ -26,9 +26,9 @@
 
 * UI group should be up to date about the functionality of the other group functionality
 * Add a wizard page giving the option to keep the default instance or they can change it.
-*Reform the question in the beginner mode
+* Reform the question in the beginner mode
 * Specify somewhere in the wizard about the order in which instance list is shown 
-
+* Prepare different prototypes to select among them
 
 ## July 14th, 2017
 
