@@ -3,14 +3,15 @@
 ##July 21st, 2017
 
 *Minute taker:  Ravi
-*Attendes outside the SICS project group: Sneha,Patrick
+*Attendees outside the SICS project group: Sneha,Patrick
 *Absentees: ___
 
 
 ### Presentation by UI group
+
+
 ### Questions asked after the presentation
 
-*
 ###Discussion about the UI group presentation
 
 *Instead of having "Compare two"  and "Compare all" button have one compare button which allow user manually to select the algorithm they want to compare.
