@@ -1,6 +1,6 @@
 # Weekly meetings
 
-##July 21st, 2017
+## July 21st, 2017
 
 * Minute taker: Ravi
 * Attendees outside the SICS project group: Sneha,Patrick
