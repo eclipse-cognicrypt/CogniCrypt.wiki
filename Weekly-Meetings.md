@@ -19,8 +19,10 @@
 * Decide when intermediate UI study to be done for all the groups.
 
 * User study tip:
+
       * what do you want to find out? What do you want to measure?
       * Carry out the user study even its not complete to figure out what user liked.Though it is not complete.
+
 * UI group should be up to date about the functionality of the other group functionality
 * Add a wizard page giving the option to keep the default instance or they can change it.
 *Reform the question in the beginner mode
