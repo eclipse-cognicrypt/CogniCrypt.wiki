@@ -12,7 +12,7 @@
 
 ### Questions asked after the presentation
 
-###Discussion about the UI group presentation
+### Discussion about the UI group presentation
 
 * Instead of having "Compare two"  and "Compare all" button have one compare button which allow user manually to select the algorithm they want to compare.
 
