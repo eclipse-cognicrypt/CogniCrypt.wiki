@@ -1,5 +1,65 @@
 # Weekly meetings
 
+## August 1st, 2017
+
+* Date: August 1st, 2017 - 1pm
+* Minute taker: @cho0thee
+* Absentees: Ravi, Lisa
+
+## Agenda
+* Announcements
+* Sub-group reports
+* AOB
+
+### Announcements
+* the design document will be reviewed by end of August
+* there's another reservation of the conference room every other Tuesday from 11am to 12pm (starting on August 8th, 2017), other than that, the room is booked until the end of the year
+
+### TI report
+* currently working on issue #41, conceptually the solution is set, it will be continued until next week, if major problems come up, splitting up to start with issue #11 is reconsidered
+
+## UI report
+* creation of prototypes is in progress
+* planning on conducting a user study this month using the UI prototypes created so far
+* changes to the UI that are suggested in various issues are reconsidered when user feedback about the new drafts is available (for example issues related to the advanced mode)
+* current prototypes are developed in Pencil
+* @kruegers: Prototypes might rather serve discussions among developers of CogniCrypt, but are hard to use for evaluation by users. An actual implementation would be more suitable to be presented to study participants.
+* @kruegers: study participants with Java knowledge can be found among the students, if cryptography knowledge is needed, members of the department are willing to participate
+* room bookings for studies can be done via @kruegers
+* issue #25 is resolved
+
+## CP report
+* issue #40 has been revised, it is now in revision by @kruegers
+* custom providers will be kept in a textfile in the repository as a start
+* concerning main issue #13
+  * an advanced mode does not seem to be needed
+  * manual editing of files by the cryptographer is not needed
+  * issue #14 is to be seen as an extension to #13
+* today's work: conceptual work on integrating new providers
+* signing providers for testing? implementations can be tested either way, but providers can be signed by the department supposed to be integrated at some point
+* @kruegers: roadmap for differentiating between provider-based implementations and others
+  * given a jar-file decide whether it contains a suitable master class for a provider
+  * do a context switch in the wizard depending on whether one has been found or not
+  * workflow without providers should be targeted first
+* until next week: prototyping, discussion with the UI group, preparation of the implementation
+* rough estimate for the implementation of a wizard for non-provider-based algorithms: 45 days
+
+## AOB
+* student assistents' work in the department
+  * @CCPah
+    * build server management and configuration
+    * new task on user authentication (currently discontinued)
+    * has ideas on merging questions into single pages
+  * @anson91
+    * new task on trust establishment
+    * new UI widgets might arise (will be announced by @kruegers)
+    * connection test in the TLS task (contains a button as a new widget)
+* issue #47 (blank window)
+  * details on reproduction should be gathered by the TI group
+
+End: 1.32pm
+
+
 ## July 21st, 2017
 
 * Minute taker: Ravi
