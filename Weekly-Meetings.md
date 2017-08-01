@@ -27,16 +27,15 @@
 * UI group should be up to date about the functionality of the other group functionality
 * Add a wizard page giving the option to keep the default instance or they can change it.
 * Reform the question in the beginner mode
-* Specify somewhere in the wizard about the order in which instance list is shown 
+* Specify somewhere in the wizard about the order in which instance list is shown
 * Prepare different prototypes to select among them
 
 ## July 14th, 2017
 
 ### Template
 
-* Minute taker: __Anan_
+* Minute taker: Anan
 * Attendees outside the SICS project group: Sneha, Patrick
-* Absentees: ___
 
 ### Dates in which stefan and lisa are availability
 
@@ -47,13 +46,13 @@
   * August 22snd either handled by Lisa alone or cancelled
   * September 5th Stefan will try to set up a meeting
   * September 12th cancelled
- 
+
 ### Presentation by TI Group
 
 ### Discussion about TI Group presentation
 
 *In clafer file: take input from the user by giving options(Algorithm from JCA or custom library)  
-                                                  
+
 *XSL file: For JCA algorithms  the  whole code is taken from the XSL file so user don not want to type the code.
 
 ### August meeting day fixed
@@ -72,7 +71,7 @@
 ### Presentations by Ahmed and the CP group
 
 ### Discussed ideas to implement the interface for the cryptographers (for CP group)
-The UI should 
+The UI should
 * accept the type of algorithm being integrated
 * allow the creation of a new provider, or integration into an existing custom provider
 * accept a name for the algorithm
@@ -82,7 +81,7 @@ The UI should
 * send an email out (?) [unsure who the recipient should be]
 
 * [CP group] Please add/update any point if I missed any, or if you have any concerns.
- 
+
 ### Split into subgroups to discuss assigned issues with Stefan.
 
 ---
