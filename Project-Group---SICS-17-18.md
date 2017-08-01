@@ -1,5 +1,7 @@
 # Minutes Weekly meetings
-* [[July 21th, 2017|Weekly-Meetings#july-21th-2017]]
+* [[August 1st, 2017|Weekly-Meetings#august-1st-2017]]
+* [[July 28th, 2017|Weekly-Meetings#july-28th-2017]]
+* [[July 21st, 2017|Weekly-Meetings#july-21st-2017]]
 * [[July 14th, 2017|Weekly-Meetings#july-14th-2017]]
 * [[July 7th, 2017|Weekly-Meetings#july-7th-2017]]
 
