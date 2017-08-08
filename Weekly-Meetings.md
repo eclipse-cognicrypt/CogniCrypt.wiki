@@ -6,7 +6,7 @@
 * Minute taker: @cho0thee
 * Absentees: Ravi, Lisa
 
-## Agenda
+### Agenda
 * Announcements
 * Sub-group reports
 * AOB
