@@ -1,3 +1,78 @@
+## August 8th, 2017
+
+* Date: August 8th, 2017 - 1pm
+* Minute taker: @manakan-anusha
+* Absentees: Ravi
+
+### Agenda
+* Announcements
+* Sub-group reports
+* AOB
+
+### Announcements
+* Meeting timing next week(15-08-2017)-Skype meeting-6pm by stefan. 
+* White board- Email sent by the mentor
+### TI report
+* Created a new container page,hardcoded the json files,match the containment.Changing few validations.
+* @kruegers:If the next page is sequential, why do you need a next id on the page
+* @rajiv: Good question
+* @kruegers: The next ID automatically links to the next page. We still need something.
+* @cho0thee: In case we have a merge point later, the page movement would not be sequential, and the next page id needs to be saved
+* @rajiv: Reviews on design Document
+   * No formalization on exactly what we should do.
+* @lisa: Reviews on the Design Document
+   * No need of much details in the Design Document. 
+   * Check whether the goals are in scope.
+   * Decision on one main goal.For example the creation of stub for c/c++(CP group responsibility) is a huge task.
+   * Milestones where not defined in the document.
+   * Decision on empty milestones,monthly presentations.
+   * Only smaller objectives defined ,defining a set of clear milestones.
+* @rajiv: Rethinking of the designed plan. We would prefer to work on the most difficult wizard page. Make the code that is running in the background more robust rather than concentrating more on the user studies.
+* @kruegers: More better solution is testing a subset. Just having the UI some other way. Doing some random test without actual implementation.
+* @lisa: The intermediate study will not be an actual study. Analyze of the users how they understand the UI.
+* @lisa: The implementation of the subgroups should be going in 2 different directions: Coding,UI design. The UI can be tested without the hard code. Models  for the back end. Similar UI design in the front end.
+* Current plan: @rajiv
+   * Getting the answers and creating json file.
+   * Link to XSL.
+   * Creating a UI for clafer.
+   * Creating a UI for XSL.
+* @kruegers: Divide the tasks into smaller tasks. Pen an issue and assign it to your respective subgroup members.
+
+### CP report
+* Creation of Prototype(Reviewed by UI gROUP)
+* Explanation about the design of the prototype.
+* @ahmed: UML diagrams to understand the sequence of working.
+     * Explanation about the Code Extraction.
+* @kruegers: Mock integration of block cipher.
+      * Implement the creation of own provider.
+* @lisa: Do not overload the pages nor have pages with single questions.Based on the reviews of the user study 1 code can be changed. The goal of code analysis is a complex one.
+* Reviews on the Design Document CP part: Huge Text fields in the prototypes are not good.
+* Next week goals: Wizard complete by next week.
+* @kruegers: Reviewing the diagrams is not necessary by the mentors.
+* @lisa: Finalize the planning.Documentation related to the project should be kept in one single place. Milestones should be defined in one single file and compulsory access to the mentors.
+* @kruegers: Try  to implement as many engine classes as possible.
+### UI report
+* @sushmitha: Two types of prototypes created.
+* One will be created by @sushmitha the second prototype will be created by @anan.
+* By the end of next week the prototypes will be implemented and the user study will be conducted.
+* @Lisa: Asked for Schedule ,plan, number of users,materials.
+  * Usage of a software which will be able to record video for a long time.
+* @sushmitha: Can we give working prototypes for the user or implemented tool.
+* @lisa: Better to give the tool to the user.
+* @anan: Weekly milestone
+  * Two different tools.
+* Suggestion on user studies by @lisa
+  * Do not compare the current UI to the designed UI.
+*@Lisa : How easy was it? 
+   * How many prototypes will you test?
+   * How long will be the task?
+   * How long are you planning to to give him the task?
+   * metric for measurement?
+   * What is wrong with the current UI?
+   * Couple of questions related to every wizard should be defined.
+
+
+
 # Weekly meetings
 
 ## August 1st, 2017
