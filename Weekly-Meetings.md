@@ -18,7 +18,7 @@
 ### TI report
 * currently working on issue #41, conceptually the solution is set, it will be continued until next week, if major problems come up, splitting up to start with issue #11 is reconsidered
 
-## UI report
+### UI report
 * creation of prototypes is in progress
 * planning on conducting a user study this month using the UI prototypes created so far
 * changes to the UI that are suggested in various issues are reconsidered when user feedback about the new drafts is available (for example issues related to the advanced mode)
@@ -28,7 +28,7 @@
 * room bookings for studies can be done via @kruegers
 * issue #25 is resolved
 
-## CP report
+### CP report
 * issue #40 has been revised, it is now in revision by @kruegers
 * custom providers will be kept in a textfile in the repository as a start
 * concerning main issue #13
@@ -44,7 +44,7 @@
 * until next week: prototyping, discussion with the UI group, preparation of the implementation
 * rough estimate for the implementation of a wizard for non-provider-based algorithms: 45 days
 
-## AOB
+### AOB
 * student assistents' work in the department
   * @CCPah
     * build server management and configuration
