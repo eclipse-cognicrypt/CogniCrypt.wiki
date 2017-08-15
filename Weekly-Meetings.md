@@ -1,3 +1,5 @@
+# Weekly meetings
+
 ## August 8th, 2017
 
 * Date: August 8th, 2017 - 1pm
@@ -70,10 +72,6 @@
    * metric for measurement?
    * What is wrong with the current UI?
    * Couple of questions related to every wizard should be defined.
-
-
-
-# Weekly meetings
 
 ## August 1st, 2017
 
