@@ -21,7 +21,19 @@
 * ...
 
 ### CP report
-* ...
+* e2 guidelines have been mentioned, what are they about?
+  * @kruegers: They are recommendations for crypto experts on how to prevent side-channel attacks and so on. Most likely they will be provided as text files which means that if the CP group has to implement an interface to display those guidelines, it will probably just show text.
+* the group created a public GitHub repository
+  * @kruegers: Private ones can be created within CrossingTUD. The CP group's repository will be moved there.
+* studying implementation of new cryptographic primitives
+* milestone: dealing with symmetric encryption (either this or next month)
+* @kruegers: Don't spend too much time on mock-ups. Begin implementing. Only then, constructive feedback can be given.
+* first milestone: creation of the CP group-specific wizard
+* @kruegers: What will be done until next week?
+  * create Java packages
+  * create the wizard
+  * collect further questions
+* @kruegers: The new wizard should be pointed to (by a button, for example) from CogniCrypt's main wizard ("Implement a cryptographic component"). There, a user should be able to decide between a new task or algorithm.
 
 ## August 8th, 2017
 
