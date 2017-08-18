@@ -1,5 +1,28 @@
 # Weekly meetings
 
+## August 15th, 2017
+
+* Date: August 15th, 2017 - 6.20pm
+* Minute taker: @ahmed-bt
+* Absentees: @RaviShaw143
+* Remote: @kruegers
+
+### Agenda
+* Announcements
+* Sub-group reports
+
+### Announcements
+* ...
+
+### TI report
+* ...
+
+### UI report
+* ...
+
+### CP report
+* ...
+
 ## August 8th, 2017
 
 * Date: August 8th, 2017 - 1pm
