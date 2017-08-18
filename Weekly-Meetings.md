@@ -9,10 +9,9 @@
 ### Agenda
 * Announcements
 * Sub-group reports
-* AOB
 
 ### Announcements
-* Meeting timing next week(15-08-2017)-Skype meeting-6pm by stefan. 
+* Meeting timing next week(15-08-2017)-Skype meeting-6pm by stefan.
 * White board- Email sent by the mentor
 ### TI report
 * Created a new container page,hardcoded the json files,match the containment.Changing few validations.
@@ -23,7 +22,7 @@
 * @rajiv: Reviews on design Document
    * No formalization on exactly what we should do.
 * @lisa: Reviews on the Design Document
-   * No need of much details in the Design Document. 
+   * No need of much details in the Design Document.
    * Check whether the goals are in scope.
    * Decision on one main goal.For example the creation of stub for c/c++(CP group responsibility) is a huge task.
    * Milestones where not defined in the document.
@@ -53,6 +52,7 @@
 * @kruegers: Reviewing the diagrams is not necessary by the mentors.
 * @lisa: Finalize the planning.Documentation related to the project should be kept in one single place. Milestones should be defined in one single file and compulsory access to the mentors.
 * @kruegers: Try  to implement as many engine classes as possible.
+
 ### UI report
 * @sushmitha: Two types of prototypes created.
 * One will be created by @sushmitha the second prototype will be created by @anan.
@@ -65,7 +65,7 @@
   * Two different tools.
 * Suggestion on user studies by @lisa
   * Do not compare the current UI to the designed UI.
-*@Lisa : How easy was it? 
+* @Lisa : How easy was it?
    * How many prototypes will you test?
    * How long will be the task?
    * How long are you planning to to give him the task?
