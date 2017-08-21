@@ -13,7 +13,7 @@
 
 ### Announcements
 * No meeting with Stefan next week
-* If needed, 
+* If needed, request Lisa for a meeting
 
 ### TI report
 * ...
@@ -22,7 +22,8 @@
 * 2 Situation will be given to the user 
 * The user will be allowed to use the google set
 * By next week, 3 user studies will be finished
-* @Lisa: - Finding out someone who's confused might help you to have more accurate results just by being there.
+* @Lisa: 
+* - Finding out someone who's confused might help you to have more accurate results just by being there.
 * - will review the protocol 
 * - The current plan is very fine
 * Next Saturday is the first user study
