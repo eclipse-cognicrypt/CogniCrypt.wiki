@@ -4,7 +4,7 @@
 
 * Date: August 15th, 2017 - 6.20pm
 * Minute taker: @ahmed-bt
-* Absentees: @RaviShaw143
+* Absentees: @RaviShaw143, @singh-tarandeep, @sushmi21
 * Remote: @kruegers
 
 ### Agenda
@@ -12,11 +12,23 @@
 * Sub-group reports
 
 ### Announcements
-* No meeting with Stefan next week
+* No meeting next week
 * If needed, request Lisa for a meeting
 
 ### TI report
-* ...
+* Tasks are already decomposed and added to github, but it looks like it was not a good idea. For this reason, everything is migrated to gitlab for now
+* Is it okay if the issues made in github be deleted ? 
+* @kruegers: you can only close them
+* highlight issues will be kept in Github
+* It would be wasting of time, if issues will be migrated back to github in another repository
+* @kruegers: Kepp the high-level issues in the github repository, close the very granular ones, and for code reference the issue in your commit message. 
+* First milestone: Create all the models and classes + paper prototypes
+* Second milestone: Create all the views and link them to the model : in September 
+* @kruegers: 
+* - if you will have to share some documentation, then I would rather go with extra repository like CP is going.
+* 
+* From September until January/February the subgroup will focus on the business logic
+* @kruegers: Patrick has reviewed your issue, and I will review it it the following days. 
 
 ### UI report
 * 2 Situation will be given to the user 
@@ -41,7 +53,7 @@
   * create Java packages
   * create the wizard
   * collect further questions
-* @kruegers: The new wizard should be pointed to (by a button, for example) from CogniCrypt's main wizard ("Implement a cryptographic component"). There, a user should be able to decide between a new task or algorithm.
+* @kruegers: The new wizard should be pointed to (by a button, for example) from CogniCrypt's main wizard ("Integrating a cryptographic component"). There, a user should be able to decide between a new task or primitive.
 
 ## August 8th, 2017
 
