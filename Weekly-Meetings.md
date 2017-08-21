@@ -17,8 +17,7 @@
 
 ### TI report
 * Tasks are already decomposed and added to github, but it looks like it was not a good idea. For this reason, everything is migrated to gitlab for now
-* Is it okay if the issues made in github be deleted ? 
-* @kruegers: you can only close them
+* @kruegers: you can only close issues, not delete them.
 * highlight issues will be kept in Github
 * It would be wasting of time, if issues will be migrated back to github in another repository
 * @kruegers: Kepp the high-level issues in the github repository, close the very granular ones, and for code reference the issue in your commit message. 
