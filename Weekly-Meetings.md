@@ -24,9 +24,7 @@
 * @kruegers: Kepp the high-level issues in the github repository, close the very granular ones, and for code reference the issue in your commit message. 
 * First milestone: Create all the models and classes + paper prototypes
 * Second milestone: Create all the views and link them to the model : in September 
-* @kruegers: 
-* - if you will have to share some documentation, then I would rather go with extra repository like CP is going.
-* 
+* @kruegers: if you will have to share some documentation, then I would rather go with extra repository like CP is going.
 * From September until January/February the subgroup will focus on the business logic
 * @kruegers: Patrick has reviewed your issue, and I will review it it the following days. 
 
