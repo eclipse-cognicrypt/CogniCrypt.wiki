@@ -1,5 +1,86 @@
 # Weekly meetings
 
+## August 29th, 2017
+
+* Date: August 29th, 2017 - 6 p.m.
+* Minute taker: @sushmi21
+* Absentees: @RaviShaw143, @anan
+* Remote: @kruegers
+
+### Agenda
+* Announcements
+* Sub-group reports
+
+### Announcements
+* Next week the meeting will be at 1 p.m (Note: It can also be earlier or later. Lisa will let us know by Monday).
+* Stefan will be available for the next week's meeting.
+* Stefan will be on a vacation in two weeks.
+
+
+### CP report
+* New prototypes reviewed by UI group and changed it again.
+* Created packages and classes for current milestone ending on 5th of September.
+* Created json files for block cipher, message digest.
+* Added a button in CogniCrypt wizard. Finished our first wizrd page to show the type of primitives from which we can go to a specific page. Currently, working on only one cipher type.
+* Will finish implementation next week.
+* This milestone was to create wizard pages dynamically. i.e. json file created depending on the type of primitives and questions in pages.
+* @kreugers : Are you reading the content of the wizard page from a file?
+* Next milestone to create clafer model.
+* Adding provider - @anusha will be implementing the csp
+* Creating new mock-up and it will be showed to Stefan as soon as possible.
+* Next week : Milestone review
+
+### TI report
+* Sent pull request for issue 41. Found an issue while merging so altered the code slightly.
+* Explained about the changes that @cho0thee made to the code.
+* Maintaining a list of pages instead of maintaining a list of questions. The object of the question will be passed, so that the method could be accessed.
+* Milestone : Created Basic infrastructure. i.e.Created packages and basic classes inside it.
+* Finalizing the mockup is the next milestone.
+* Pencil prototype was created and got it reviewed from UI group.
+* Showed and explained about the functionality of each page in the prototype.
+* @kreugers :
+  - Will the wizard page change dynamically? What are the other options in the dropdown?
+  - Will the library location text field be hidden?
+* Explained about the pop-up
+* @kreugers :
+  - How will someone, who does not know about clafer, understand abstract and concrete? 
+  - Better to give it in Object oriented terminology like class and instances. 
+  - Will the complex clafer be in one screen?
+* @lisa: Have a page that behaves like an index
+* @kreugers : Maybe give like a tree overview 
+* @ahmed-bt : Add a button to help two tasks which only slightly differ. Help in click reduction.
+* Explained about the pop ups separated by tabs.
+* @kreugers : Will it also show the questions along with hashes?
+* @lisa : Why do you want an id. As an user, it is easy to remember the question I asked than remembering some string. You use the id in background and show only the question. 
+* @kreugers : Will you be running coherence check on free text fields?
+* Validation will be done at every stage.
+* @kreugers : How will I encode code options?
+* Explained about Creating XSL file UI.
+* @lisa : Do you have any checks for adding invalid texts?
+* Checking will be done in the background.
+* @lisa : Opening code in eclipse editor is better. Think about high level display and editing of XSL. 
+
+
+### UI report 
+* Did a presentation about the results of the user study.
+* Explained about the protocol and purpose of the study.
+* The drawbacks in the tool observed during the study was presented.
+* Asked for the clarification in the question : 'Will your application regularly encrypt data chunks of several gigabytes?'
+* @kreugers : The question means 'Will the encryption be performed regularly on several gigabytes'. It does not mean that the encryption is performed regularly or not.
+* @Lisa : The results are very good. How are you planning to use them? Will you come up with entirely new UI ?
+  * We will add descriptions for the answer option.
+  * Add some tool tip or information.
+  * Reformulate the existing questions.
+* Asked whether changes in the Instead details part could be made. Can we show only security and performance? Can we show only less number of algorithms?
+* @kreugers : 
+  - Check if the instance details part is really editable. I don't think so it is editable.
+  - Number of algorithm can be reduced at least in beginner mode. Can have one algorithm combination from per security per performance.
+  - You can show only the default one or come up with some other idea
+* @lisa : May be a question is added telling the user that this the default one and do you want to view the other available combination.
+* Why is it showing the algorithms with medium security, even after selecting (during task configuration) the security level as very secure?
+* @kreugers : Then open an issue in gitHub and report it.
+ 
+
 ## August 15th, 2017
 
 * Date: August 15th, 2017 - 6.20pm
