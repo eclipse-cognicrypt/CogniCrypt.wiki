@@ -59,7 +59,13 @@
 * @lisa : Do you have any checks for adding invalid texts?
 * Checking will be done in the background.
 * @lisa : Opening code in eclipse editor is better. Think about high level display and editing of XSL. 
-
+* @kreugers : 
+  - Translate the commands in XSL.
+  - Make it more abstract with may be if commands or something like that. 
+  - Showing code is fine but reduce number of XSL commands
+* Explained about grouping existing features.
+* @kreugers : Explain what is grouping to the user
+* Started working on next milestone. Creating fragments of UI in a class.
 
 ### UI report 
 * Did a presentation about the results of the user study.
