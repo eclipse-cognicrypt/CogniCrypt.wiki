@@ -1,5 +1,24 @@
 # Weekly meetings
 
+## September 5th, 2017
+
+* Date: September 5th, 2017 - 1 p.m.
+* Minute taker: @singh-tarandeep
+* Absentees: @RaviShaw143, @sushmi21
+* Remote: @Lisa
+
+### Agenda
+* Announcements
+* Sub-group reports
+
+### Announcements
+* Next week there will be no meeting. (Note: They will confirm till weekend).
+
+
+
+
+# Weekly meetings
+
 ## August 29th, 2017
 
 * Date: August 29th, 2017 - 6 p.m.
