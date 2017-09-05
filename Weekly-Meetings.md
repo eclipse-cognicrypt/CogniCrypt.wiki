@@ -1,6 +1,6 @@
 # Weekly meetings
 
-## August 5th, 2017
+## August 29th, 2017
 
 * Date: August 29th, 2017 - 6 p.m.
 * Minute taker: @sushmi21
