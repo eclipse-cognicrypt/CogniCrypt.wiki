@@ -1,5 +1,88 @@
 # Weekly meetings
 
+## September 5th, 2017
+
+* Date: September 5th, 2017 - 1 p.m.
+* Minute taker: @singh-tarandeep
+* Absentees: @RaviShaw143, @sushmi21
+* Remote: @lisa
+
+### Agenda
+* Announcements
+* Sub-group reports
+
+### Announcements
+* Stefan will let us know about next week meeting.
+* Stefan will be on a vacation for two weeks.
+
+
+### CP report
+* @ahmed: Presented the first milestone.
+* Total three milestones:
+	* Creation of Wizard
+	* Creation of Clafer
+	* Creation of Provider
+* The wizard prototype reviewed by UI team.
+* We create new JSON file containing all the questions and then we will start implementation.
+* Explained the updated prototype after UI review.
+* @kreugers: What if you choose Asymmetric (step: 2/10)? 
+* The second question on that page should disappear.
+* @kreugers: What happens if I click on check examples?
+* @ahmed: Explained about the wizard and prototype. 
+* @kreugers: How do you know in advance about key size?
+* @ahmed: Maybe we can give them the range of key size.
+* @kreugers: You give them just regular text field and a + button and allow the user to enter and add.
+* @ahmed: We can give radio buttons for range value.
+* Explained about modes of operation in multiple check boxes.
+* @kreugers: Add another checkbox and allow the user to specify their own mode of operation. But for now, this is good.
+* @singh-tarandeep: We can add an extra checkbox with named other.
+* @ahmed: For next page, we are not sure about the classes yet because of the provider.
+* kreugers: They can have one class with 2 methods. Maybe instead of asking for classes, ask for methods.
+* Created json files for block cipher, message digest.
+* Added a button in CogniCrypt wizard. Finished our first wizard page to show the type of primitives from which we can go to a specific page. Currently, working on only one cipher type.
+* Adding provider - @anusha will be implementing the CSP
+* @lisa: Are you updating on the shared repository?
+* @ahmed: yes, before working update everything.
+
+* Creating new mock-up and it will be shown to Stefan as soon as possible.
+* Current Plan: 
+* Updating Wizard that matches the prototype.
+* Working on issue 40.
+* Create clafer model.
+* Creating a provider mockup.
+
+### TI report
+* First wizard page working by @rthroat 
+* Getting an idea of infrastructure and UI part.
+* @kreugers: What in force guided mode?
+* Explained about the changes that @rthroat made to the code.
+* @cho0thee worked on pop-up 
+* Able to set clafer constraints in a similar way of featureIDE.
+* @kreugers: Asked about problems facing in it.
+* @cho0thee: We want to generate clafer syntax or try to pass UI to java code.
+* @kreugers: Get regular clafer model because at one point you just need .cfr. You can also watch featureIDE in CogniCrypt as they are using binary.
+* Current Plan: Next week probably Clafer. If we have clafer then we have a solid base for next pages.
+
+### UI report 
+* Present prototype to @lisa.
+* Explained about the newly added task description for easy to understand.
+* @kreugers: Do you switch the change?
+* @anan: If a checkbox is selected it will take to beginner mode.
+* @kreugers: There should be beginner mode by default.
+*  Explained about the wizard.
+* The three questions come in a single page.
+* Explained the wizard page showing first basics of instance detail and then briefly after pressing show more button.
+* @Lisa: Can the user edit the text?
+* @kreugers: I don’t think to allow the user to edit the detail. Just give the filter.
+  * @anan: Only for padding or every option.
+  * @kreugers: Don’t make one filter for each option, make one filter for all options.
+* @kreugers: What is in TI compare tab? 
+  * @anan: Nothing we haven’t do anything here yet.
+* @kreugers: Make sure you merge Master branch first so that others can merge after.
+
+
+# Weekly meetings
+
 ## August 29th, 2017
 
 * Date: August 29th, 2017 - 6 p.m.
@@ -21,14 +104,14 @@
 * New prototypes reviewed by UI group and changed it again.
 * Created packages and classes for current milestone ending on 5th of September.
 * Created json files for block cipher, message digest.
-* Added a button in CogniCrypt wizard. Finished our first wizrd page to show the type of primitives from which we can go to a specific page. Currently, working on only one cipher type.
+* Added a button in CogniCrypt wizard. Finished our first wizard page to show the type of primitives from which we can go to a specific page. Currently, working on only one cipher type.
 * Will finish implementation next week.
 * This milestone was to create wizard pages dynamically. i.e. json file created depending on the type of primitives and questions in pages.
 * @kreugers : Are you reading the content of the wizard page from a file?
 * Next milestone to create clafer model.
-* Adding provider - @anusha will be implementing the csp
-* Creating new mock-up and it will be showed to Stefan as soon as possible.
-* Next week : Milestone review
+* Adding provider - @anusha will be implementing the CSP
+* Creating new mock-up and it will be shown to Stefan as soon as possible.
+* Next week: Milestone review
 
 ### TI report
 * Sent pull request for issue 41. Found an issue while merging so altered the code slightly.
