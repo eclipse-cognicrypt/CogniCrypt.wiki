@@ -23,7 +23,7 @@
 	* Creation of Clafer
 	* Creation of Provider
 * The wizard prototype reviewed by UI team.
-* We create new JSON file containing all the questions and then we will start implementation.
+* We create new JSON file containing all the questions and then we started implementation.
 * Explained the updated prototype after UI review.
 * @kreugers: What if you choose Asymmetric (step: 2/10)? 
 * The second question on that page should disappear.
@@ -36,11 +36,11 @@
 * Explained about modes of operation in multiple check boxes.
 * @kreugers: Add another checkbox and allow the user to specify their own mode of operation. But for now, this is good.
 * @singh-tarandeep: We can add an extra checkbox with named other.
-* @ahmed: For next page, we are not sure about the classes yet because of the provider.
+* @ahmed: For next page, we are not sure about the classes yet.
 * kreugers: They can have one class with 2 methods. Maybe instead of asking for classes, ask for methods.
 * Created json files for block cipher, message digest.
-* Added a button in CogniCrypt wizard. Finished our first wizard page to show the type of primitives from which we can go to a specific page. Currently, working on only one cipher type.
-* Adding provider - @anusha will be implementing the CSP
+* Added a button in CogniCrypt wizard. Finished our first wizard page to show the type of primitives from which we can go to a specific page. Currently, working only on one cipher type.
+* Adding provider - @anusha will be implementing the CSP's mockup.
 * @lisa: Are you updating on the shared repository?
 * @ahmed: yes, before working update everything.
 
