@@ -20,7 +20,7 @@
 
 ### Reviews of Design Document
 * @kruegers : Description part was good. Evaluation and Time planning sections lacked concrete details. Concrete feedback will be given by the end of the week.
-* @lisa : Gann charts were not readable in the design doc
+* @lisa : Gantt charts were not readable in the design doc
 
 ### CP report
 * @anusha & @singh-tarandeep : Working on clafer model
