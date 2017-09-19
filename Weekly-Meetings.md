@@ -2,7 +2,53 @@
 
 ## September 19th, 2017
 
+* Date: September 19th, 2017
+* Minute taker: @Ravishaw143
+* Absentees: @singh-tarandeep, @sushmi21, @rthroat, @anan
+* Remote: @lisa, @ahmed
 
+### Agenda
+* Announcements
+* Reviews of Design Document
+* Sub-group reports
+
+
+### Announcements
+* Seminar phase performance of each project member has been evaluated. All members will get to know their grades within this week.
+* Design documents grade given - 2,3
+* @kruegers : Finished almost all my trips so won't be cancelling the meetings. October last week meeting could be cancel. 
+
+### Reviews of Design Document
+* @kruegers : Description part was good. Evaluation and Time planning sections lacked concrete details. Concrete feedback will be given by the end of the week.
+* @lisa : Gann charts were not readable in the design doc
+
+### CP report
+* @anusha & @singh-tarandeep : Working on clafer model
+* @ahmed is working on wizard which will be displaying more than one questions in it.  
+* @kruegers: look in the existing code of CogniCrypt to get help. Specifically look for Package name AbsConstraint in that look for a Class called InstanceGenerator.
+* @ahmed is working on an issue 40 and has commented on that issue 
+* @kruegers: keep focusing on milestones. How are you gonna show the milestones achieved?
+* @anusha: Thinking to update the design document to show the milestones achieved
+* @kreugers: If you decide to update the milestones in Design document then all groups should update their milestones in design document only.
+* @cho0thee: Don't agree with updating the design document to show the milestones as it does not give technical supports compare to what we get in github or gitlab.
+
+### UI report
+* @anan said @anusha to  report the following:
+* working on issue 91
+* Will be changing prototypes to come up with a improve UI and then present to lisa
+* @kruegers: Prototypes should be mail to me also.
+
+
+### TI report
+
+* To come up with user testable UI by end of this week
+* @rthroat is working on reusable feature of Clafer functionality
+* @Ravishaw143 is working on code insertion part of Xsl template
+* @cho0thee is working on dialogs feature 
+* Next week plan is to have part of the UI user testable with dummy data
+* To have a detailed user study of Clafer related UI as this is the complex one
+* @lisa asked about the user needed to carry out the study.
+* prototypes of the UI to be sent to @lisa and @kruegers
 
 ## September 5th, 2017
 
