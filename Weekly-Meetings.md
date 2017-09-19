@@ -1,5 +1,9 @@
 # Weekly meetings
 
+## September 19th, 2017
+
+
+
 ## September 5th, 2017
 
 * Date: September 5th, 2017 - 1 p.m.
