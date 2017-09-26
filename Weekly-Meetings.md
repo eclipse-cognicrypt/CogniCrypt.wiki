@@ -1,5 +1,16 @@
 # Weekly meetings
 
+## September 26th, 2017
+
+* Date: September 26th, 2017
+* Minute taker: @cho0thee
+* Absentees: @singh-tarandeep, @sushmi21, @anan, @manakan-anusha
+* Remote: @lisa
+
+### Agenda
+* Feedback Design Document
+* Sub-group reports
+
 ## September 19th, 2017
 
 * Date: September 19th, 2017
