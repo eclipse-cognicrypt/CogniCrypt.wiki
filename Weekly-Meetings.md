@@ -16,7 +16,7 @@
 ### Announcements
 * Seminar phase performance of each project member has been evaluated. All members will get to know their grades within this week.
 * Design documents grade given - 2,3
-* @kruegers : Finished almost all my trips so won't be cancelling the meetings. October last week meeting could be cancel. 
+* @kruegers : Finished almost all my trips so won't be cancelling the meetings. October last week meeting could be cancel.
 
 ### Reviews of Design Document
 * @kruegers : Description part was good. Evaluation and Time planning sections lacked concrete details. Concrete feedback will be given by the end of the week.
@@ -26,7 +26,7 @@
 * @anusha & @singh-tarandeep : Working on clafer model
 * @ahmed is working on wizard which will be displaying more than one questions in it.  
 * @kruegers: look in the existing code of CogniCrypt to get help. Specifically look for Package name AbsConstraint in that look for a Class called InstanceGenerator.
-* @ahmed is working on an issue 40 and has commented on that issue 
+* @ahmed is working on an issue 40 and has commented on that issue
 * @kruegers: keep focusing on milestones. How are you gonna show the milestones achieved?
 * @anusha: Thinking to update the design document to show the milestones achieved
 * @kreugers: If you decide to update the milestones in Design document then all groups should update their milestones in design document only.
@@ -44,7 +44,7 @@
 * To come up with user testable UI by end of this week
 * @rthroat is working on reusable feature of Clafer functionality
 * @Ravishaw143 is working on code insertion part of Xsl template
-* @cho0thee is working on dialogs feature 
+* @cho0thee is working on dialogs feature
 * Next week plan is to have part of the UI user testable with dummy data
 * To have a detailed user study of Clafer related UI as this is the complex one
 * @lisa asked about the user needed to carry out the study.
@@ -75,10 +75,10 @@
 * The wizard prototype reviewed by UI team.
 * We create new JSON file containing all the questions and then we started implementation.
 * Explained the updated prototype after UI review.
-* @kreugers: What if you choose Asymmetric (step: 2/10)? 
+* @kreugers: What if you choose Asymmetric (step: 2/10)?
 * The second question on that page should disappear.
 * @kreugers: What happens if I click on check examples?
-* @ahmed: Explained about the wizard and prototype. 
+* @ahmed: Explained about the wizard and prototype.
 * @kreugers: How do you know in advance about key size?
 * @ahmed: Maybe we can give them the range of key size.
 * @kreugers: You give them just regular text field and a + button and allow the user to enter and add.
@@ -95,25 +95,25 @@
 * @ahmed: yes, before working update everything.
 
 * Creating new mock-up and it will be shown to Stefan as soon as possible.
-* Current Plan: 
+* Current Plan:
 * Updating Wizard that matches the prototype.
 * Working on issue 40.
 * Create clafer model.
 * Creating a provider mockup.
 
 ### TI report
-* First wizard page working by @rthroat 
+* First wizard page working by @rthroat
 * Getting an idea of infrastructure and UI part.
 * @kreugers: What in force guided mode?
 * Explained about the changes that @rthroat made to the code.
-* @cho0thee worked on pop-up 
+* @cho0thee worked on pop-up
 * Able to set clafer constraints in a similar way of featureIDE.
 * @kreugers: Asked about problems facing in it.
 * @cho0thee: We want to generate clafer syntax or try to pass UI to java code.
 * @kreugers: Get regular clafer model because at one point you just need .cfr. You can also watch featureIDE in CogniCrypt as they are using binary.
 * Current Plan: Next week probably Clafer. If we have clafer then we have a solid base for next pages.
 
-### UI report 
+### UI report
 * Present prototype to @lisa.
 * Explained about the newly added task description for easy to understand.
 * @kreugers: Do you switch the change?
@@ -126,7 +126,7 @@
 * @kreugers: I don’t think to allow the user to edit the detail. Just give the filter.
   * @anan: Only for padding or every option.
   * @kreugers: Don’t make one filter for each option, make one filter for all options.
-* @kreugers: What is in TI compare tab? 
+* @kreugers: What is in TI compare tab?
   * @anan: Nothing we haven’t do anything here yet.
 * @kreugers: Make sure you merge Master branch first so that others can merge after.
 
@@ -176,31 +176,31 @@
   - Will the library location text field be hidden?
 * Explained about the pop-up
 * @kreugers :
-  - How will someone, who does not know about clafer, understand abstract and concrete? 
-  - Better to give it in Object oriented terminology like class and instances. 
+  - How will someone, who does not know about clafer, understand abstract and concrete?
+  - Better to give it in Object oriented terminology like class and instances.
   - Will the complex clafer be in one screen?
 * @lisa: Have a page that behaves like an index
-* @kreugers : Maybe give like a tree overview 
+* @kreugers : Maybe give like a tree overview
 * @ahmed-bt : Add a button to help two tasks which only slightly differ. Help in click reduction.
 * Explained about the pop ups separated by tabs.
 * @kreugers : Will it also show the questions along with hashes?
-* @lisa : Why do you want an id. As an user, it is easy to remember the question I asked than remembering some string. You use the id in background and show only the question. 
+* @lisa : Why do you want an id. As an user, it is easy to remember the question I asked than remembering some string. You use the id in background and show only the question.
 * @kreugers : Will you be running coherence check on free text fields?
 * Validation will be done at every stage.
 * @kreugers : How will I encode code options?
 * Explained about Creating XSL file UI.
 * @lisa : Do you have any checks for adding invalid texts?
 * Checking will be done in the background.
-* @lisa : Opening code in eclipse editor is better. Think about high level display and editing of XSL. 
-* @kreugers : 
+* @lisa : Opening code in eclipse editor is better. Think about high level display and editing of XSL.
+* @kreugers :
   - Translate the commands in XSL.
-  - Make it more abstract with may be if commands or something like that. 
+  - Make it more abstract with may be if commands or something like that.
   - Showing code is fine but reduce number of XSL commands
 * Explained about grouping existing features.
 * @kreugers : Explain what is grouping to the user
 * Started working on next milestone. Creating fragments of UI in a class.
 
-### UI report 
+### UI report
 * Did a presentation about the results of the user study.
 * Explained about the protocol and purpose of the study.
 * The drawbacks in the tool observed during the study was presented.
@@ -211,14 +211,14 @@
   * Add some tool tip or information.
   * Reformulate the existing questions.
 * Asked whether changes in the Instead details part could be made. Can we show only security and performance? Can we show only less number of algorithms?
-* @kreugers : 
+* @kreugers :
   - Check if the instance details part is really editable. I don't think so it is editable.
   - Number of algorithm can be reduced at least in beginner mode. Can have one algorithm combination from per security per performance.
   - You can show only the default one or come up with some other idea
 * @lisa : May be a question is added telling the user that this the default one and do you want to view the other available combination.
 * Why is it showing the algorithms with medium security, even after selecting (during task configuration) the security level as very secure?
 * @kreugers : Then open an issue in gitHub and report it.
- 
+
 
 ## August 15th, 2017
 
@@ -240,20 +240,20 @@
 * @kruegers: you can only close issues, not delete them.
 * highlight issues will be kept in Github
 * It would be wasting of time, if issues will be migrated back to github in another repository
-* @kruegers: Keep the high-level issues in the github repository, close the very granular ones, and for code reference the issue in your commit message. 
+* @kruegers: Keep the high-level issues in the github repository, close the very granular ones, and for code reference the issue in your commit message.
 * First milestone: Create all the models and classes + paper prototypes
-* Second milestone: Create all the views and link them to the model : in September 
+* Second milestone: Create all the views and link them to the model : in September
 * @kruegers: if you will have to share some documentation, then I would rather go with extra repository like CP is going.
 * From September until January/February the subgroup will focus on the business logic
-* @kruegers: Patrick has reviewed your issue, and I will review it it the following days. 
+* @kruegers: Patrick has reviewed your issue, and I will review it it the following days.
 
 ### UI report
-* 2 Situation will be given to the user 
+* 2 Situation will be given to the user
 * The user will be allowed to use the google set
 * By next week, 3 user studies will be finished
-* @Lisa: 
+* @Lisa:
 * - Finding out someone who's confused might help you to have more accurate results just by being there.
-* - will review the protocol 
+* - will review the protocol
 * - The current plan is very fine
 * Next Saturday is the first user study
 
