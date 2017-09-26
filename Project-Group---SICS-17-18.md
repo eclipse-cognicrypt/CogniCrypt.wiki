@@ -1,4 +1,6 @@
 # Minutes Weekly meetings
+* October 3rd, 2017 (public holiday)
+* [[September 26th, 2017 |Weekly-Meetings#september-26th-2017]]
 * [[September 19th, 2017 |Weekly-Meetings#september-19th-2017]]
 * September 12th, 2017 (cancelled)
 * [[September 5th, 2017 |Weekly-Meetings#september-5th-2017]]

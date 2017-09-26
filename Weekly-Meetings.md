@@ -10,6 +10,48 @@
 ### Agenda
 * Feedback Design Document
 * Sub-group reports
+* General remarks
+
+### Feedback on the Design Document
+  * encorporate a revision of the evaluation part in the final document
+  * plan for more time for the final version (also consider exams, paper assignments, ...)
+    * also consider the final presentation, **have a dry run**
+  * send a revision of the document to Lisa and Stefan, if desired
+  * give access to the document repository, if available
+
+### TI report
+  * presentation of the current UI implementation
+  * @kruegers: do not mention Clafer in the UI, the user shouldn't be required to know about it
+  * @kruegers: consider guiding the user, if views are very busy, where is he/she supposed to start?
+  * @kruegers: can any details in the Variability Modeling page be left out? it seems busy
+  * @rajiv-thorat: evaluating integration of the Eclipse editor into the plugin
+    * seems inconvenient
+  * @rajiv-thorat: Look at the high-level questions draft as a tabbed dialog. We came across a doubt, here. The *linking questions* tab might be unnecessary UI when users haven't created all the questions yet, so it might be moved to an isolated dialog.
+    * @kruegers agrees, but changes can be postponed
+  * @Lisa: views are not necessarily too busy, stick with the current ideas and discuss them with the UI group before user evaluation
+  * presentation of the current dialogs implementations
+  * @Lisa: did the UI get validated by the UI group?
+    * yes, as mock-ups, so far, the implementation doesn't deviate
+  * @kruegers: will you be able to catch up until the next milestone or drop features?
+    * will catch up, next milestone is on backend implementations
+
+### CP report
+  * @ahmed-bt finished working issue #40, keeps working on the wizard
+	* progress of the other team members has to be discussed
+  * next milestone: wizard and creation of the Clafer model
+  * Ahmed's part: link clafer model to the wizard
+  * the others were supposed to prepare the backend
+  * @kruegers: send an update to Lisa and Stefan about what the others did
+  * @ahmed-bt: if updating the wizard finished, would starting on the user study earlier make sense?
+    * @kruegers: do not conduct a full user-study but rather a user test on particular parts of the current implementation
+  * @ahmed-bt: the milestone will most likely not be reached in time, linking the Clafer model to the wizard takes too much time, catching up with the milestones will be possible
+
+### General remarks
+* Team members have to catch up with their working hours when sick or absent
+* If absent, give feedback about the progress to the sub-group lead for them to be able to pass it on during the meeting
+* Consider the working hours for the project group when choosing courses for the next semester. The group will have to agree upon a meeting day.
+* October 3rd is a public holiday. The group will agree on an alternative meeting next week.
+
 
 ## September 19th, 2017
 
