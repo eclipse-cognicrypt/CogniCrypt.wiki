@@ -1,5 +1,30 @@
 # Weekly meetings
 
+## October 5th, 2017
+* Minute taker: @rthorat
+* Absentees: @sushmi21, @anan, @RaviShaw143, @lisa
+
+### Agenda
+* CP September milestone report
+* Sub-group reports
+* General remarks
+
+### CP September milestone report
+* The wizard is not yet complete. Currently working on Symmetric block cipher.
+* Stefan: what is the behavior when the possibility of more than one key is selected? Ahmed: The UI to update the ranges for all the keys will be displayed.
+* Ahmed: how detailed the description of the algorithm be? Stefan: Doesn't really matter, but a short one (60-80 words is preferable)
+* The name of the algorithm can be read from the Clafer file, the author information can be asked off the user.
+* Ahmed: how may keys are possible. Stefan: difficult to say.
+* The implementation of generating the Clafer model is not completed yet.
+* Next: Start working on the provider, and attempt the catch up till the next milestone.
+* [IMP] Stefan: make sure to define the interfacing data structures between classes so that everyone can continue working independently on their assigned tasks.
+
+### TI report
+* Showed the approximation of the contents and the expectations of first user study.
+* Next: target to finish the user study document and send it to Stefan and Lisa along with the UI group. Begin working on the Controller classes until the feedback on the UI.
+
+
+
 ## September 26th, 2017
 
 * Date: September 26th, 2017
