@@ -9,31 +9,31 @@
 * Sub-group reports
 
 ### Announcements
-*The meeting room for next week is F1.310 in the HNI building.(till november 6).
-*For the first 4 weeks the meeting hours will be from 9 am to 5 pm.
-*Afterwards from 9 am to 4 pm.
+* The meeting room for next week is F1.310 in the HNI building.(till november 6).
+* For the first 4 weeks the meeting hours will be from 9 am to 5 pm.
+* Afterwards from 9 am to 4 pm.
 
 ### UI group
 * Should show the updation on friday.
 
 ### TI group
-*Send the document of the protocol to lisa and stefan.
-*Should have an idea about the connection between Cognicrypt and their work. 
-*User Study: 
-Number of participants: 2 or 3
-Participants: Mix of people(know about CogniCrypt and do not know CogniCrypt)
-Question: 15 minutes duration
-Clafer part:30 minutes
-XSL part: 30 minutes
-*Expectations from User Study: Usability feedback from observing the users, suggestions,are they able to complete the task
-*Lisa: setting limited time is not a better option.
-*Cris will be there as an participant to give feedback n the actual tool.
-*Protocol should be stend before next week.
+* Send the document of the protocol to lisa and stefan.
+* Should have an idea about the connection between Cognicrypt and their work.
+* User Study:
+  * Number of participants: 2 or 3
+  * Participants: Mix of people(know about CogniCrypt and do not know CogniCrypt)
+  * Question: 15 minutes duration
+  * Clafer part:30 minutes
+  * XSL part: 30 minutes
+* Expectations from User Study: Usability feedback from observing the users, suggestions,are they able to complete the task
+* Lisa: setting limited time is not a better option.
+* Cris will be there as an participant to give feedback n the actual tool.
+* Protocol should be stend before next week.
 
 ### TI group
-*They will do their User Study within one month.
-*Next week they will be ready with the protocol.
-*Make an interface within the group members.
+* They will do their User Study within one month.
+* Next week they will be ready with the protocol.
+* Make an interface within the group members.
 
 
 ## October 5th, 2017
