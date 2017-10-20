@@ -1,3 +1,88 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Weekly meeting
+
+## October 16th, 2017
+* Minute taker: @manakan-anusha
+* Absentees: @taran
+* Remote: @lisa
+
+### Agenda
+* Announcements
+* Sub-group reports
+
+### Announcements
+* We have build server.
+* Now is the right time to start writing tests.
+* Stefan: I will constantly ask for the reviews about the tests.
+
+### UI group
+* Added description box in the first wizard page. Now if a task is selected from the combo box, a description of it will be displayed below it. Currently, only sample text is added. Exact text description will be added with some help. 
+* Stefan: Come up with the description and I and lisa will comment.
+* The advance mode check box has been modified. the name advanced mode has been misleading the users when we did the user study so we changed it.
+* A button for code review is added in the last wizard page.
+* This will display a pop up with the code that will be generated into the java project.
+* @Stefan: Why only pop-up at each stage ? Why not pop-up at every question?
+* @Stefan: Add the Screen shot's of code preview of the consequences of every page. 
+* @Anan is working on the tool tip.
+* The issue related to UI group has been taken over by @ahmed but now will be solved by the UI group. 
+* @Lisa: Where are you adding the changes?
+* @Sushmitha: Current version of CogniCrypt.
+
+### TI group
+* @Lisa : Reviews on User Study Protocol
+* What kind of things are you measuring?
+* What is the name of your character ?
+* What do you consider as success?
+* @Rajiv: Pretty subjective in mind. If they go through the task without any interference then that is the measure of success for us.
+* When is the user  study?
+* Rajiv: Stuck on two things Pop-ups by @Ravi and @Rajiv.
+* By next week we hope we have the user study. 
+* We will send you the details of the participants by next week. You can contact them.
+* Stefan: How is the test writing going on?
+* Difficult to come up with tests. 
+* @Stefan: ui.testplugincall.rcptt. Its a bit buggy.
+* rcptt tests in CogniCrypt are a bit outdated.
+* They should give an idea how it works.
+
+### CP group
+* We have protocol.
+* We are trying to test the UI by just filling  the questions.
+* We are planning to have two users one with average cryptography knowledge and the other would be cryptographic expert so that we have reviews from both of them.
+* You can get valuable feedback from Cryptographic expert.
+* Stefan: Are you sure wheather the questions are right? You should be sure as you have read the documentation.
+* First do the user study with symmetric ciphers and then contact the cryptographers.
+* Send us the protocol by mid of the week.
+* Stefan: Any testing reviews?
+* @Taran is studying about testing and helping us.
+
+### Announcements
+* Oct 28th ( Skype meeting by Lisa)
+* Stefan: I have finally got the other plugin integrated. Merge it into the master of your local repositories subgroup. For UI its easy as you have only 10 commits. For other groups it will be tough.
+
+
 # Weekly meeting
 
 ## October 9th, 2017
