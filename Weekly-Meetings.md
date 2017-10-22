@@ -69,9 +69,9 @@
 
 ### CP group
 * We have protocol.
-* User Study: The user will have to answer some questions from the ui related the custom algorithm.
-* We are planning to have two users one with average cryptography knowledge and the other would be cryptographic expert so that we have reviews from both of them.
-* You can get valuable feedback from Cryptographic expert.
+* User Study: The user will have to answer some questions from the ui related to the custom algorithm.
+* We are planning to have two test-users; one with average cryptography knowledge and the other would be cryptographic expert so that we have different reviews.
+* Stefan: You can get valuable feedback from Cryptographic expert.
 * Stefan: Are you sure wheather the questions are right? You should be sure as you have read the documentation.
 * First do the user study with symmetric ciphers and then contact the cryptographers.
 * Send us the protocol by mid of the week.
