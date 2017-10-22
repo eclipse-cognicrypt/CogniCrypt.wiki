@@ -69,7 +69,7 @@
 
 ### CP group
 * We have protocol.
-* We are trying to test the UI by just filling  the questions.
+* User Study: The user will have to answer some questions from the ui related the custom algorithm.
 * We are planning to have two users one with average cryptography knowledge and the other would be cryptographic expert so that we have reviews from both of them.
 * You can get valuable feedback from Cryptographic expert.
 * Stefan: Are you sure wheather the questions are right? You should be sure as you have read the documentation.
