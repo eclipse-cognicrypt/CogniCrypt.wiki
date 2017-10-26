@@ -2,13 +2,13 @@
 
 # Weekly meeting
 
-## October 23rd, 2017
+### October 23rd, 2017
 
 * Minute taker: @sushmi21
 * Absentees: @taran @ahmed
 * Remote: @lisa
 
-## Announcements :Nil
+### Announcements :Nil
 
 ### TI group
 * Problem with XSL popup is fixed for user study.
