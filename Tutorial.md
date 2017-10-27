@@ -1,0 +1,3 @@
+CogniCrypt comprises two features to assist in the usage of cryptographic APIs. First, it may generate code wrappers around cryptographic APIs that implement programming tasks involving cryptography. Currently, CogniCrypt supports code generation for five (TODO: check number) such tasks. For develop. To this end, CogniCrypt employs a suite of static code analyses constantly running the background and checking for misuses of cryptographic APIs. Thanks to its tight integration into Eclipse, developers are alerted of misuses by regular Eclipse error markers. For more details on how to use both feature, please refer to their tutorial pages:
+* [[Generator for Code Examples |tutorial-code-generator]]
+* [[Analysis for Misuses of Cryptographic APIs|tutorial-code-generator]]
