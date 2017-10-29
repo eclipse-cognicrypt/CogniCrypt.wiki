@@ -1,4 +1,4 @@
-This tutorial page describes how one would use CogniCrypt's code-generation feature. For a more technical description of how the code generation works in the background, please refer to [http://bodden.de/pubs/knr+17cognicrypt.pdf](Tool Paper on CogniCrypt) published at ASE 2017.
+This tutorial page describes how one would use CogniCrypt's code-generation feature. For a more technical description of how the code generation works in the background, please refer to [Tool Paper on CogniCrypt](http://bodden.de/pubs/knr+17cognicrypt.pdf) published at ASE 2017.
 
 # Launching the Code Generator
 
