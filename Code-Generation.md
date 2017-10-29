@@ -1,3 +1,5 @@
+This tutorial page describes how one would use CogniCrypt's code-generation feature. For a more technical description of how the code generation works in the background, please refer to [http://bodden.de/pubs/knr+17cognicrypt.pdf](Tool Paper on CogniCrypt) published at ASE 2017.
+
 # Launching the Code Generator
 
 CogniCrypt's code generator can most easily be triggered by clicking the CogniCrypt button in the Eclipse tool bar. In this case, CogniCrypt applies a number of heuristics to determine which project the code should be generated into. First and foremost, if a Java file is opened in the editor when the button is being clicked, CogniCrypt selects its project for code generation. Another way of triggering the code generator is through opening the context menu on the respective project and select the entry "Launch CogniCrypt" as displayed in the screenshot below.
