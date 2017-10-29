@@ -1,4 +1,6 @@
 * [[Home|Home]]
 * [[Tutorial|Tutorial]]
+  * [[Generation of Secure Usage Examples|Code-Generation]]
+  * [[Detection of Misuses of Cryptographic APIs|Code-Analysis]]
 * [[Project Groups SICS|Project-Group---SICS-17-18]]
   * [[Meetings|Weekly-Meetings]]
