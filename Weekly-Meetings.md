@@ -2,6 +2,53 @@
 
 # Weekly meeting
 
+### October 30th, 2017
+
+* Minute taker: @taran
+* Absentees: @sushmi21 @stefan
+* Remote: @lisa
+
+### Announcements :Nil
+
+### CP group
+* @ahmed: Discuss about protocol and prototype send to @lisa and @stfan for review. Going to give two algorithms to users 1 is Blowfish and 2nd is custom algorithms.
+* @lisa: When are you planning to do user study?
+* @ahmed: 15th November.
+* Creating new wizard for user study.
+* @taran is working on UI testing using RCPTT plugin and created the new prototype for user study.
+* @anusha is working on protocol and message digest questions which will review by @stefan.
+* Milestone: 
+* @ahmed: We will start with XSL file and the wizard for next step.
+* Good thing that we have the prototype for next part which is created by @taran.
+
+
+### UI group
+* @anan: Last week working with help button on the wizard and its working now. Change the combo box to radio buttons and then change the alignment. Working with description part but the description is not yet confirmed.
+* @lisa: Two questions.
+* The help button covers complete wizard or on some wizard pages?
+* @anan: In every page, the help button is coming but the relative content is not done yet.
+* @lisa: you started working on text?
+* @anan: No, we were working on description box.
+* @lisa: When you have something that is working but missing content, make sure you push it so that everyone can see it.
+* @anan: Next week we are working on description box and also we are trying to change the YES/NO questions from the combo box to radio buttons.
+* @lisa: Also remembers one of the subgroups start their user study and you have to help them, so did you guys working on together?
+* @rajiv: We were planning with UI group so that show them protocols and they also give us some feedback. 
+* Milestone:
+* @anan: Finish the preview button.
+* Work on issues currently present on CogniCrypt.
+ 
+### TI group:
+* @rajiv: We stuck with merging issue so we are trying to solve it but not completed yet.
+* @rajiv: @ravi and @andre working on bugs in the popup and solve it today and @rajiv is working on setting the milestone for October up to date and setting up for November. In November we will be concentrating on the backend.
+* @ravi is working with high-level questions.
+* @andre has been working with Clafer.
+* @rajiv worked on non-guided mode page and continue working on the backend as well.
+* @lisa: Hows testing going?
+* @ravi: Last week I started looking at RCPTT tools. Later I got clafer feature from the clafer page, so I stop working on testing and started with high-level question page.
+* @lisa: @ravi and @taran should meet together cause they are working on testing.
+* @ravi: If we have some issue using RCPTT, somebody here who can help?
+* @lisa: If you have any question just mail us. 
+
 ### October 23rd, 2017
 
 * Minute taker: @sushmi21
