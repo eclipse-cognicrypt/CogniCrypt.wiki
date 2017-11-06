@@ -1,4 +1,6 @@
 # Minutes Weekly meetings
+* [[October 30th, 2017 |Weekly-Meetings#october-30th-2017]]
+* [[October 23rd, 2017 |Weekly-Meetings#october-23rd-2017]]
 * [[October 16th, 2017 |Weekly-Meetings#october-16th-2017]]
 * [[October 5th, 2017 |Weekly-Meetings#october-5th-2017]]
 * [[September 26th, 2017 |Weekly-Meetings#september-26th-2017]]
