@@ -2,7 +2,7 @@
 
 # Weekly meeting
 
-### October 30th, 2017
+## October 30th, 2017
 
 * Minute taker: @taran
 * Absentees: @sushmi21 @stefan
@@ -17,7 +17,7 @@
 * Creating new wizard for user study.
 * @taran is working on UI testing using RCPTT plugin and created the new prototype for user study.
 * @anusha is working on protocol and message digest questions which will review by @stefan.
-* Milestone: 
+* Milestone:
 * @ahmed: We will start with XSL file and the wizard for next step.
 * Good thing that we have the prototype for next part which is created by @taran.
 
@@ -32,11 +32,11 @@
 * @lisa: When you have something that is working but missing content, make sure you push it so that everyone can see it.
 * @anan: Next week we are working on description box and also we are trying to change the YES/NO questions from the combo box to radio buttons.
 * @lisa: Also remembers one of the subgroups start their user study and you have to help them, so did you guys working on together?
-* @rajiv: We were planning with UI group so that show them protocols and they also give us some feedback. 
+* @rajiv: We were planning with UI group so that show them protocols and they also give us some feedback.
 * Milestone:
 * @anan: Finish the preview button.
 * Work on issues currently present on CogniCrypt.
- 
+
 ### TI group:
 * @rajiv: We stuck with merging issue so we are trying to solve it but not completed yet.
 * @rajiv: @ravi and @andre working on bugs in the popup and solve it today and @rajiv is working on setting the milestone for October up to date and setting up for November. In November we will be concentrating on the backend.
@@ -47,9 +47,9 @@
 * @ravi: Last week I started looking at RCPTT tools. Later I got clafer feature from the clafer page, so I stop working on testing and started with high-level question page.
 * @lisa: @ravi and @taran should meet together cause they are working on testing.
 * @ravi: If we have some issue using RCPTT, somebody here who can help?
-* @lisa: If you have any question just mail us. 
+* @lisa: If you have any question just mail us.
 
-### October 23rd, 2017
+## October 23rd, 2017
 
 * Minute taker: @sushmi21
 * Absentees: @taran @ahmed
@@ -87,10 +87,10 @@
 * Adding Help contents to the Help view that gets displayed when the help button is clicked.
 * @Stefan: Why do you need Help? Tooltip will be providing the description, so what is the purpose of help?
 * Tooltips are added only for the input fields. Help will be added describing all the questions and answer options.
-* Worked on Code Preview button, but the pop up is not showing the code now. 
+* Worked on Code Preview button, but the pop up is not showing the code now.
 * @Stefan: Copy some parts of code from XslBasedGenerator class and try it.
 * The Help contents are stored in html file and they are referenced from an xml file. Extension points for those xml files are added in plugin.xml.
-* @Stefan: Try storing the contents in json file. 
+* @Stefan: Try storing the contents in json file.
 
 ## October 16th, 2017
 * Minute taker: @manakan-anusha
@@ -107,15 +107,15 @@
 * Stefan: I will constantly ask for the reviews about the tests.
 
 ### UI group
-* Added description box in the first wizard page. Now if a task is selected from the combo box, a description of it will be displayed below it. Currently, only sample text is added. Exact text description will be added with some help. 
+* Added description box in the first wizard page. Now if a task is selected from the combo box, a description of it will be displayed below it. Currently, only sample text is added. Exact text description will be added with some help.
 * Stefan: Come up with the description and I and lisa will comment.
 * The advance mode check box has been modified. the name advanced mode has been misleading the users when we did the user study so we changed it.
 * A button for code review is added in the last wizard page.
 * This will display a pop up with the code that will be generated into the java project.
 * @Stefan: Why only pop-up at each stage ? Why not pop-up at every question?
-* @Stefan: Add the Screen shot's of code preview of the consequences of every page. 
+* @Stefan: Add the Screen shot's of code preview of the consequences of every page.
 * @Anan is working on the tool tip.
-* The issue related to UI group has been taken over by @ahmed but now will be solved by the UI group. 
+* The issue related to UI group has been taken over by @ahmed but now will be solved by the UI group.
 * @Lisa: Where are you adding the changes?
 * @Sushmitha: Current version of CogniCrypt.
 
@@ -127,10 +127,10 @@
 * @Rajiv: Pretty subjective in mind. If they go through the task without any interference then that is the measure of success for us.
 * When is the user  study?
 * Rajiv: Stuck on two things Pop-ups by @Ravi and @Rajiv.
-* By next week we hope we have the user study. 
+* By next week we hope we have the user study.
 * We will send you the details of the participants by next week. You can contact them.
 * Stefan: How is the test writing going on?
-* Difficult to come up with tests. 
+* Difficult to come up with tests.
 * @Stefan: ui.testplugincall.rcptt. Its a bit buggy.
 * rcptt tests in CogniCrypt are a bit outdated.
 * They should give an idea how it works.
@@ -149,9 +149,6 @@
 ### Announcements
 * Oct 28th ( Skype meeting by Lisa)
 * Stefan: I have finally got the other plugin integrated. Merge it into the master of your local repositories subgroup. For UI its easy as you have only 10 commits. For other groups it will be tough.
-
-
-# Weekly meeting
 
 ## October 9th, 2017
 * Minute taker: @anan
