@@ -2,6 +2,50 @@
 
 # Weekly meeting
 
+## November 6th, 2017
+
+* Minute taker: @ahmed-bt
+* Absentees: no one 
+* Remote: @lisa
+
+### Agenda
+* Sub-group reports
+* General remarks
+
+
+### CP-group report
+  * Updated version of the protocol of the user study has been forwarded to Lisa & Stefan
+  * Lisa: The protocol is way much better than the previous one. The protocol is very good, nothing has be to be changed
+  * User study is scheduled to be done in 10 days ( 15th November ) 
+  * Stefan have found participants for the subgroup user study. List of a couple of emails will be sent to the group soon
+  * Number of participants has been changed from 2 to 3 to have better results at the end of the user study.
+  * Lisa: you have to ask UI group about the prototype for the user study ! 
+  * Taran made the RCPTT work and testing was successful
+  * Ahmed: Tried to get the list of the developer project methods using reflection but it was impossible
+  * Stefan: you can look for AST (Abstract Syntax Tree) Parser/Visitor API 
+  * Anusha prepared some questions about Message digest, and she will support the team with a document about some engine methods. She has to post the question on github and tag Stefan for a review.
+
+### TI-group report
+  * Worked lately on the user study ( Fixed some issues and made some changes )
+  * all members will handle the user study and takes notes (on Andre's machine) 
+  * Lisa: make sure that one of you is the main contact with the participant 
+  * User study: a room has already been booked, it will be done on Andre's machine, and recording the screen from Virtual Box will be used.
+
+### UI-group report
+  * The group had lately merging problems with the new version of the master. The problem is now almost fixed.
+  * Anan completed advanced mode arrangements.
+  * Working on the last wizard page will be the task for this week.
+  * Stefan: Try to implement Ravi's suggestion
+  * Stefan: Read a json file, then create a temporary html file, and later show the help content
+  * Stefan: you should merge the ui branch into the master, it may be helpful for other subgroups
+
+### General remarks
+* Make sure to work 20 hours per week.
+* Achieving all milestones and working less, it won't affect your grade. However, if the final work is not finished in time, then fulfilling 20 working hours per week (or not) will affect your grade.
+* Setting time blocks in your schedule will help you more to achieve the weekly 20 working hours.
+* no meeting on 18th December ( last meeting this year will be on 11.12.2017 ) 
+* The first meeting of 2018 will be on 08.01.2018 if Lisa is available, otherwise it will be on 13.01.2018 
+
 ## October 30th, 2017
 
 * Minute taker: @taran
@@ -65,7 +109,7 @@
 * We have started working on controller part.
 * @Stefan: Have you completed the prototype for the study?
 * @Stefan: What is the time plan for backend?
-* Working quicker that expected.
+* Working quicker than expected.
 * Modify the UI after the User study.
 * Next week's plan: Work on User study
 
