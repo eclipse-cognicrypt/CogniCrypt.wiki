@@ -3,7 +3,7 @@
 # Weekly meeting
 ## November 20th, 2017
 * Minute taker: @anan
-* Absentees:Nil
+* Absentees:Taran
 
 ### Agenda
 * Announcements
