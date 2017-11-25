@@ -1,6 +1,36 @@
 
 
 # Weekly meeting
+## November 20th, 2017
+* Minute taker: @anan
+* Absentees:Nil
+
+### Agenda
+* Announcements
+* Sub-group reports
+
+### Announcements
+* Next week meeting time with Stefan is from 1 pm to 3 pm.
+* Lisa is not for the next week meeting.
+
+### UI group
+* They will put the screen shot of user interface of the advanced mode alignment in GitHub.
+* The default algorithm from the last wizard page should not be excluded.
+### TI group
+*First User Study is finished.
+*Discussed about the user study with stefan and Lisa.
+*Lisa asked them to include both bottom-up and top-down approach if possible.
+*Some text of syntax can be included or some examples can be given so that the user can use that or edit it and use.
+*Stefan asked them to include the Graph library to visualize like a tree and in the graph view the user can add the properties and constraints.
+*They suggested to change the xsl file that is shown in the UI. 
+* Next week they will be doing the controller things and starting with the back end.
+*They will be parallely working with the feedback from the user study.
+
+### CP group
+* Their First user study is on Wednesday.
+* Three of the group members will be there for the user study.
+* Ahmed will be working on the new wizard.
+* Taran and Anusha will be working on the clafer thing.
 
 ## November 6th, 2017
 
