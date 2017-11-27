@@ -1,6 +1,37 @@
 
 
 # Weekly meeting
+## November 27th, 2017
+* Minute taker: @abirke
+
+### Agenda
+* Sub-group reports
+
+### UI group
+* recent work
+  * decorations added
+  * default algorithm in algorithm list shown as a label
+  * introduction of radio button as a question type
+  * code preview
+  * help content for the sidebar
+  * @kruegers: The html file for the help content should be generated when clicking on the question mark. The xml file referenced from the source code should only contain a dummy link.
+* next week: user study
+* future work
+  * add a slider for the security level
+  * change the naming of security levels
+
+### CP group
+* user study was conducted with one participant, more appointments will be made
+* recent work
+  * Clafer dependencies
+
+### TI group
+* discussion on Eclipse locations
+* @kruegers: getResourceFromWithin method is supposed to work with both the run configuration Eclipse Plugin when built from the source code and an installed version of the CogniCrypt plugin
+* unit tests including SWT dependencies fail with an error referencing 32bit libraries of SWT
+* @kruegers: remove 32bit builds if that solves the problem
+* see issue #122
+
 ## November 20th, 2017
 * Minute taker: @anan
 * Absentees:Taran
@@ -22,7 +53,7 @@
 *Lisa asked them to include both bottom-up and top-down approach if possible.
 *Some text of syntax can be included or some examples can be given so that the user can use that or edit it and use.
 *Stefan asked them to include the Graph library to visualize like a tree and in the graph view the user can add the properties and constraints.
-*They suggested to change the xsl file that is shown in the UI. 
+*They suggested to change the xsl file that is shown in the UI.
 * Next week they will be doing the controller things and starting with the back end.
 *They will be parallely working with the feedback from the user study.
 
@@ -35,7 +66,7 @@
 ## November 6th, 2017
 
 * Minute taker: @ahmed-bt
-* Absentees: no one 
+* Absentees: no one
 * Remote: @lisa
 
 ### Agenda
@@ -46,19 +77,19 @@
 ### CP-group report
   * Updated version of the protocol of the user study has been forwarded to Lisa & Stefan
   * Lisa: The protocol is way much better than the previous one. The protocol is very good, nothing has be to be changed
-  * User study is scheduled to be done in 10 days ( 15th November ) 
+  * User study is scheduled to be done in 10 days ( 15th November )
   * Stefan have found participants for the subgroup user study. List of a couple of emails will be sent to the group soon
   * Number of participants has been changed from 2 to 3 to have better results at the end of the user study.
-  * Lisa: you have to ask UI group about the prototype for the user study ! 
+  * Lisa: you have to ask UI group about the prototype for the user study !
   * Taran made the RCPTT work and testing was successful
   * Ahmed: Tried to get the list of the developer project methods using reflection but it was impossible
-  * Stefan: you can look for AST (Abstract Syntax Tree) Parser/Visitor API 
+  * Stefan: you can look for AST (Abstract Syntax Tree) Parser/Visitor API
   * Anusha prepared some questions about Message digest, and she will support the team with a document about some engine methods. She has to post the question on github and tag Stefan for a review.
 
 ### TI-group report
   * Worked lately on the user study ( Fixed some issues and made some changes )
-  * all members will handle the user study and takes notes (on Andre's machine) 
-  * Lisa: make sure that one of you is the main contact with the participant 
+  * all members will handle the user study and takes notes (on Andre's machine)
+  * Lisa: make sure that one of you is the main contact with the participant
   * User study: a room has already been booked, it will be done on Andre's machine, and recording the screen from Virtual Box will be used.
 
 ### UI-group report
@@ -73,8 +104,8 @@
 * Make sure to work 20 hours per week.
 * Achieving all milestones and working less, it won't affect your grade. However, if the final work is not finished in time, then fulfilling 20 working hours per week (or not) will affect your grade.
 * Setting time blocks in your schedule will help you more to achieve the weekly 20 working hours.
-* no meeting on 18th December ( last meeting this year will be on 11.12.2017 ) 
-* The first meeting of 2018 will be on 08.01.2018 if Lisa is available, otherwise it will be on 13.01.2018 
+* no meeting on 18th December ( last meeting this year will be on 11.12.2017 )
+* The first meeting of 2018 will be on 08.01.2018 if Lisa is available, otherwise it will be on 13.01.2018
 
 ## October 30th, 2017
 
