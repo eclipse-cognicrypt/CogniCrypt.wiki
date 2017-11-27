@@ -30,7 +30,7 @@
 * @kruegers: getResourceFromWithin method is supposed to work with both the run configuration Eclipse Plugin when built from the source code and an installed version of the CogniCrypt plugin
 * unit tests including SWT dependencies fail with an error referencing 32bit libraries of SWT
 * @kruegers: remove 32bit builds if that solves the problem
-* see issue #122
+* see issue [#122](https://github.com/CROSSINGTUD/CogniCrypt/issues/122)
 
 ## November 20th, 2017
 * Minute taker: @anan
