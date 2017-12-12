@@ -1,9 +1,10 @@
 # Weekly meeting
 ## December 11th, 2017
 * Minute taker: @manakan-anusha
+* Absentees: @taran, @lisa
 
 ### Announcements 
-* @stefan: Would only respond to emails once or twice a week during christmas holidays.
+* @stefan: Would only respond to emails once or twice a week during Christmas holidays.
 * If any mail, mail to both Stefan and Lisa.
 * Fix test issues.
 * Update CP and UI branches.
