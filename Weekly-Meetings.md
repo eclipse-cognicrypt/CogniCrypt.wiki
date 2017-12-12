@@ -1,3 +1,139 @@
+# Weekly meeting
+## December 11th, 2017
+* Minute taker: @manakan-anusha
+
+### Announcements 
+* @stefan: Would only respond to emails once or twice a week during christmas holidays.
+* If any mail, mail to both Stefan and Lisa.
+* Fix test issues.
+* Update CP and UI branches.
+
+## TI group
+* Working on controller
+* Altering the way task.json works
+* Made changes in a branch from master
+* @stefan: Create a pull request
+* @rajiv: Have doubts regarding CP-group task 
+* Does the user pick the provider name from the instance being generated?
+* @stefan: Provider depends on the chosen algorithm, an algorithm depends on the user choice.
+* Right now we only have one provider
+* @rajiv: What should I expect from CP-wizard?
+* We will contact CP-Group for further details
+
+## UI group
+* Conducted user study previous week
+* 4th participant user study on Tuesday
+* Reviews: Scaling in the wizard-No indication, confused by the description box, instance list page pretty confusing.
+* @stefan: Add more options
+* rephrase other possible algorithm combinations
+* @sushmitha: Mandatory fields in the wizard where not mentioned.
+* Planning to add a mandatory field with the help of an asterisk.(*)
+* @stefan: Make sure that the user understands what asterisk means
+* @sushmitha: Add info icon(currently too tiny to see, will replace them)
+* Thinking of adding next and previous boxes to the wizard pages which has many algorithms, thinking to filter the list and present few algorithms
+* @stefan: Imagine we have 2 different algorithms. We would be having 30 combinations. Then the user should click 30 times
+* @sushmitha: He still has the option of clicking the arrows and see only a few algorithms.
+* Pop-up to show previously viewed algorithms.
+* @Stefan: If applied then the current UI gets busy. 
+* @Stefan: Not happy with the pop-ups.
+* @ahmed: Why not use a filter, by using the criteria given by the user.
+* @stefan: But that is what instance list page is doing.
+* If more providers then double the instances.
+* @stefan: Cognicrypt tells you this is the perfect instance. If you do not agree you already know what to look for.
+* The only goal is to ask more questions and make the task more easy for the user.
+* User of CogniCrypt: Somewhat experience of java and no experience of cryptography.
+
+## CP group
+* User study cancelled today.
+* Dates of user study changed.
+* @ahmed: Fixed some issues in UI.
+
+##Plan for SICS in holiday
+* @ravi: Working on solving feedback from the user study.
+* - Try to create a json file
+* - Enhance the previous UI.
+* - Time: Will work 3 days a week.
+*@rajiv: Finish advance mode, XSL
+* - XSL page: Found eclipse XSL editor.
+* - @stefan: Eclipse editor expects a user to write actual XSL.
+* - Would start off with skeleton things of what it should do.
+* - Jump into clafer thing if all these things are completed on time.
+* @stefan: All tasks should have own XSL files.
+* @anusha: Would work on clafer generator.
+* - Try to understand XSL working.
+* - Start off documentation.
+* - Understand how provider works technically.
+* @ahmed: Start and finish XSL.
+* - User study updates.
+* - Create final wizard for the second part.
+* - Clean the code.
+* - Learn code generation.
+* - Time: 30 hours per week.
+* @sushmitha: work on properties displayed in an instance details in a more better way.
+* - would work on the issues.
+* - Would work on the new previous and next buttons on the algorithm page.
+* - Time: 3 weeks 
+* @anan: Work on the issues.
+* - work on Advance mode.
+* @Andre: Clafer serialization
+* offline from 24th December to 2nd January.
+
+##Testing
+* @ What about progress in testing?
+* TI group has written 2 test cases. what are those?
+* @andre: One about clafer syntax and one about clafer variable.
+* Figure out what the test cases are doing and fix them.
+* If you leave the tests then the new person should understand how they work.
+* Make sure you have synchronization in testing.
+* UI group: No testing plans currently.
+* Currently its just the text field.
+* Implement some criteria or validate the field.
+* You can get some meaning full test cases.
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 # Weekly meeting
@@ -53,7 +189,7 @@
 *Lisa asked them to include both bottom-up and top-down approach if possible.
 *Some text of syntax can be included or some examples can be given so that the user can use that or edit it and use.
 *Stefan asked them to include the Graph library to visualize like a tree and in the graph view the user can add the properties and constraints.
-*They suggested to change the xsl file that is shown in the UI.
+*They suggested changing the xsl file that is shown in the UI.
 * Next week they will be doing the controller things and starting with the back end.
 *They will be parallely working with the feedback from the user study.
 
