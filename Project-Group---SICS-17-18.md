@@ -23,7 +23,7 @@
 * [[July 7th, 2017|Weekly-Meetings#july-7th-2017]]
 
 # Responsibilities
-Project Representative: @cho0thee
+Project Representative: @abirke
 
 Document Lead: @Manakan-Anusha
 

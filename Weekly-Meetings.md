@@ -456,7 +456,7 @@
 ## September 26th, 2017
 
 * Date: September 26th, 2017
-* Minute taker: @cho0thee
+* Minute taker: @abirke
 * Absentees: @singh-tarandeep, @sushmi21, @anan, @manakan-anusha
 * Remote: @lisa
 
@@ -536,7 +536,7 @@
 * @kruegers: keep focusing on milestones. How are you gonna show the milestones achieved?
 * @anusha: Thinking to update the design document to show the milestones achieved
 * @kreugers: If you decide to update the milestones in Design document then all groups should update their milestones in design document only.
-* @cho0thee: Don't agree with updating the design document to show the milestones as it does not give technical supports compare to what we get in github or gitlab.
+* @abirke: Don't agree with updating the design document to show the milestones as it does not give technical supports compare to what we get in github or gitlab.
 
 ### UI report
 * @anan said @anusha to  report the following:
@@ -550,7 +550,7 @@
 * To come up with user testable UI by end of this week
 * @rthroat is working on reusable feature of Clafer functionality
 * @Ravishaw143 is working on code insertion part of Xsl template
-* @cho0thee is working on dialogs feature
+* @abirke is working on dialogs feature
 * Next week plan is to have part of the UI user testable with dummy data
 * To have a detailed user study of Clafer related UI as this is the complex one
 * @lisa asked about the user needed to carry out the study.
@@ -612,10 +612,10 @@
 * Getting an idea of infrastructure and UI part.
 * @kreugers: What in force guided mode?
 * Explained about the changes that @rthroat made to the code.
-* @cho0thee worked on pop-up
+* @abirke worked on pop-up
 * Able to set clafer constraints in a similar way of featureIDE.
 * @kreugers: Asked about problems facing in it.
-* @cho0thee: We want to generate clafer syntax or try to pass UI to java code.
+* @abirke: We want to generate clafer syntax or try to pass UI to java code.
 * @kreugers: Get regular clafer model because at one point you just need .cfr. You can also watch featureIDE in CogniCrypt as they are using binary.
 * Current Plan: Next week probably Clafer. If we have clafer then we have a solid base for next pages.
 
@@ -671,7 +671,7 @@
 
 ### TI report
 * Sent pull request for issue 41. Found an issue while merging so altered the code slightly.
-* Explained about the changes that @cho0thee made to the code.
+* Explained about the changes that @abirke made to the code.
 * Maintaining a list of pages instead of maintaining a list of questions. The object of the question will be passed, so that the method could be accessed.
 * Milestone : Created Basic infrastructure. i.e.Created packages and basic classes inside it.
 * Finalizing the mockup is the next milestone.
@@ -796,7 +796,7 @@
 * @kruegers:If the next page is sequential, why do you need a next id on the page
 * @rajiv: Good question
 * @kruegers: The next ID automatically links to the next page. We still need something.
-* @cho0thee: In case we have a merge point later, the page movement would not be sequential, and the next page id needs to be saved
+* @abirke: In case we have a merge point later, the page movement would not be sequential, and the next page id needs to be saved
 * @rajiv: Reviews on design Document
    * No formalization on exactly what we should do.
 * @lisa: Reviews on the Design Document
@@ -854,7 +854,7 @@
 ## August 1st, 2017
 
 * Date: August 1st, 2017 - 1pm
-* Minute taker: @cho0thee
+* Minute taker: @abirke
 * Absentees: Ravi, Lisa
 
 ### Agenda
