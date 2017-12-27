@@ -138,8 +138,8 @@
 
 # Weekly meeting
 ## December 4th, 2017
-*Minute taker: @ravishaw143
-*absentees: @rajiv-thorat, @taran
+* Minute taker: @ravishaw143
+* absentees: @rajiv-thorat, @taran
 
 
 ### Agenda
