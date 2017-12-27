@@ -136,6 +136,51 @@
 
 
 
+# Weekly meeting
+## December 4th, 2017
+*Minute taker: @ravishaw143
+*absentees: @rajiv-thorat, @taran
+
+
+### Agenda
+* Announcements
+* Sub-group reports
+
+
+### Announcemnets
+* Lisa will be back next week
+* @ahmed: 4 person in the group will be busy in writing the seminar paper, so they will give less time to the project group this week
+
+### CP group
+* Anusha & Taran working on the clafer part
+* Ahmed started working on new wizard
+* Ahmed targets to complete the Xsl file part during holidays
+* @ahmed: Thinking to create Xsl file for each primitive for the providers
+* @kruegers: Try to create one Xsl file not seperate. Xsl files for cipher, digest needs to be created seperately
+* @kruegers: Don't spend too much time on Xsl tutorials
+
+
+### UI group
+* Replaced Combo box
+* Removing maximize button is not done
+* @kruegers: Disable the maximize button for first few pages & enable it for the last few pages?
+* @lisa: Consisting issue
+* Code preview page background should be white
+* @andre & @lisa: V_SCROLL for TLS task 
+
+### TI group
+* Framework for placing the file in right place 
+* @andre: Working on clafer dialog , disabling the OK button when fields are not filled
+* @ravi is working on high level question page dialog
+* Ravi explained to andre the work-ability of RCPTT
+* @andre discussed whether the code dependencies in Json file should be an array or not. As no case was found where multiple code dependncies are defined for an answer.
+* Auto generation of code dependency field name and boolean value discussed
+
+
+           
+
+
+
 
 # Weekly meeting
 ## November 27th, 2017
