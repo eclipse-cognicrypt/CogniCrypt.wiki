@@ -9,7 +9,7 @@
 * Fix test issues.
 * Update CP and UI branches.
 
-## TI group
+### TI group
 * Working on controller
 * Altering the way task.json works
 * Made changes in a branch from master
@@ -21,7 +21,7 @@
 * @rajiv: What should I expect from CP-wizard?
 * We will contact CP-Group for further details
 
-## UI group
+### UI group
 * Conducted user study previous week
 * 4th participant user study on Tuesday
 * Reviews: Scaling in the wizard-No indication, confused by the description box, instance list page pretty confusing.
@@ -44,17 +44,17 @@
 * The only goal is to ask more questions and make the task more easy for the user.
 * User of CogniCrypt: Somewhat experience of java and no experience of cryptography.
 
-## CP group
+### CP group
 * User study cancelled today.
 * Dates of user study changed.
 * @ahmed: Fixed some issues in UI.
 
-##Plan for SICS in holiday
+#### Plan for SICS in holiday
 * @ravi: Working on solving feedback from the user study.
 * - Try to create a json file
 * - Enhance the previous UI.
 * - Time: Will work 3 days a week.
-*@rajiv: Finish advance mode, XSL
+* @rajiv: Finish advance mode, XSL
 * - XSL page: Found eclipse XSL editor.
 * - @stefan: Eclipse editor expects a user to write actual XSL.
 * - Would start off with skeleton things of what it should do.
@@ -79,7 +79,7 @@
 * @Andre: Clafer serialization
 * offline from 24th December to 2nd January.
 
-##Testing
+#### Testing
 * @ What about progress in testing?
 * TI group has written 2 test cases. what are those?
 * @andre: One about clafer syntax and one about clafer variable.
@@ -92,51 +92,6 @@
 * You can get some meaning full test cases.
 
 
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Weekly meeting
 ## December 4th, 2017
 * Minute taker: @ravishaw143
 * absentees: @rajiv-thorat, @taran
