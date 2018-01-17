@@ -1,4 +1,47 @@
 # Weekly meeting
+## January 15th, 2018
+* Minute taker: @sushmi
+* Absentees: @taran, @anusha, @abirke
+
+### Announcements 
+* Sub-groups should show a demo of what they have done and should show their time plan for the remaining weeks on 29th of January.
+* Try run for presentation on last week of March
+* All the coding part should be completed before end of March
+* Presentation can be done until second week of April
+
+### TI group
+* @abirke working on clafer
+* Writing file, checking for missing features
+* Working to isolate unused features
+* Now, compiling clafer file by using binaries
+* @rajiv: Splitting XSL files. Testing the split function
+* Creating an idea to validate text boxes
+* Behaviour of wizard pages
+* Currently, pages are static. Should make them dynamic.
+* @ravi: Breaking high-level questions page
+* Answers are linked to the questions box.
+* Overridden the Next button. Now working on Backend
+* JSON file has been created now while clicking Finish button
+* Doing UI tests
+* @stefan: Write unit tests to check the expected was happened
+
+### CP group
+* User study was good.
+* Changed the wizards based on the user study.
+* Creating XML files at the end when the user enters information about the provider
+* @anusha and @taran stuck with clafer
+
+### UI group
+* Completed validation of the fields
+* Aligned questions on one side and answers on the other side
+* Aligned the lists and buttons for task three
+* Changed the Info icon since the previous one was small
+* Added back and next icons to switch the algorithms
+* Added a menu to view previously viewed algorithms. But the page is filled up
+* Planning to align the page differently
+* @stefan: If it is not looking good then ignore that feature
+* Comparison button is being added and working on it. Opens a separate window when the button is clicked
+
 ## December 11th, 2017
 * Minute taker: @manakan-anusha
 * Absentees: @taran, @lisa
