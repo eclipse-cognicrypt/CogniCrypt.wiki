@@ -1,4 +1,24 @@
 # Weekly meeting
+## February 5th, 2018
+* Minute taker: @rajiv-thorat
+* Absentees: @singh-tarandeep, @ahmed-bt
+### Ti
+* No exceptional update. 
+* Explanation of the constraint dialog question : Stefan: add the constraint on the higher level constraint. Check the other clafer features, and look for scenarios that may be more difficult to implement compared to the Enum.
+* The Enum extending integer for the security feature is important. Question: Why don't we use the default syntax for enums where the contents of the enum are inline to the declaration.
+* Next continue working on the documentation.
+
+### Cp
+* Anusha wishes to give a smaller demo to Stefan. UI issues being fixed. Next will work on the documentation.
+* Ahmed working on the Java project part.
+* Taran working on the Clafer part.
+
+### Ui
+* Question: On the browse button, what is the type of file that is to be selected. Ans: probably .jks.
+* Comparision of the algorithms completed. Thinking about highlighting the differences. 
+* Confusion about what Sarah expected from her filed issue.
+
+# Weekly meeting
 ## January 15th, 2018
 * Minute taker: @sushmi
 * Absentees: @taran, @anusha, @abirke
