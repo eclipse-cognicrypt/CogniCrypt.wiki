@@ -11,11 +11,11 @@
 * XML is generated at the end of the task.
 * Created two xsl file (cipher and provider).
 * Will be doing the test cases for xsl and xml in coming days.
-*Taran in on vaccation.
+*Taran in on vacation.
 *Anusha: Working on the wizard,task related to the UI and working on clafer.
 
 ### Ui
-* Sushmi:Code Preview page wizard page Advanced mode enhancement.
+* Sushmi: Code Preview page wizard page Advanced mode enhancement.
 *Anan: Compare algorithm page
 
 ### Feedback for the outline of the documentation
