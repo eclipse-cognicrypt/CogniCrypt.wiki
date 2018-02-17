@@ -11,23 +11,21 @@
 * XML is generated at the end of the task.
 * Created two xsl file (cipher and provider).
 * Will be doing the test cases for xsl and xml in coming days.
-*Taran in on vacation.
-*Anusha: Working on the wizard,task related to the UI and working on clafer.
+* Taran in on vacation.
+* Anusha: Working on the wizard,task related to the UI and working on clafer.
 
 ### Ui
 * Sushmi: Code Preview page wizard page Advanced mode enhancement.
-*Anan: Compare algorithm page
+* Anan: Compare algorithm page
 
 ### Feedback for the outline of the documentation
 * Give clarity for the titles.
-*Add motivation of the project.
-*Implementation part: Details about the features of the pages and the details of that.
-*Feature section: About the libraries, architecture and extensions.
-*Design : what was our original plan,what we had done, what we didn't do.
-*Do not repeat the sections.
+* Add motivation of the project.
+* Implementation part: Details about the features of the pages and the details of that.
+* Feature section: About the libraries, architecture and extensions.
+* Design : what was our original plan,what we had done, what we didn't do.
+* Do not repeat the sections.
 
-
-# Weekly meeting
 ## February 5th, 2018
 * Minute taker: @rajiv-thorat
 * Absentees: @singh-tarandeep, @ahmed-bt
