@@ -1,5 +1,5 @@
 # Minutes Weekly meetings
-* [[February 19th, 2018 |Weekly-Meetings#february-19th-2018]]
+* February 19th, 2018
 * [[February 12th, 2018 |Weekly-Meetings#february-12th-2018]]
 * [[February 5th, 2018 |Weekly-Meetings#february-5th-2018]]
 * January 29th, 2018

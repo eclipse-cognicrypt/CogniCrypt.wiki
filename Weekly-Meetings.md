@@ -1,5 +1,5 @@
 # Weekly meeting
-## February 11th, 2018
+## February 12th, 2018
 * Minute taker: @anan
 * Absentees: @singh-tarandeep
 ### Ti
@@ -45,7 +45,6 @@
 * Comparision of the algorithms completed. Thinking about highlighting the differences. 
 * Confusion about what Sarah expected from her filed issue.
 
-# Weekly meeting
 ## January 15th, 2018
 * Minute taker: @sushmi
 * Absentees: @taran, @anusha, @abirke
