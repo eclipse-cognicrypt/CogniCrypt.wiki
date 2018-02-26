@@ -1,4 +1,27 @@
 # Weekly meeting
+## February 19th, 2018
+* Minute taker: @ravi
+* Absentees: @anusha, @stefan
+### TI
+* Ravi: Dividing the questions to put into different pages logic implemented. Working on writing test cases for task integrator plugin
+* Rajiv: Worked to fix the problem of Xsl page which was discussed last week. The problem is almost solved
+* Andre: Created a pattern dialog box. Showed the work-ability of the pattern dialog box
+
+### CP
+* Ahmed: worked on new task code which generates JAR file of the provider. Worked on testing. 
+* Ahmed Should we merge with UI or Master branch?
+* Lisa: Merge your branch with Master first and then merge with each other. The final idea is to push your things to Master branch
+* Taran: Worked on clafer part and some part of documentation
+
+### Contributions to project group
+* @Lisa asked everyone to specify their contribution till now in the project group.
+* Ravi: Created the UI to receive questions details and for back-end part worked on the creation of the json file containing the question details given by the user in the UI. 
+* Rajiv: Initially worked on creating the general composites. Then mostly worked on the Xsl part
+* Andre: Most of the commits are related to clafer part and monitored the UI framewrok
+* Taran: Worked on some json related part, related to wizard, Some UI testing
+* Sushmitha: Worked on the Default Algorithm Page, creation of the help button and the code preview page
+* Anan: Worked on Compare algorithm page, beautification and alignment page
+
 ## February 12th, 2018
 * Minute taker: @anan
 * Absentees: @singh-tarandeep
