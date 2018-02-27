@@ -1,4 +1,51 @@
 # Weekly meeting
+
+## February 26th, 2018
+* Minute taker: @abirke
+* No absentees
+### Overall progress
+* implementation
+  * _TI group_ working towards a fully-functioning wizard
+  * _CP group_ finishing implementation this week
+  * _UI group_ finished implementation except some requests from Prof. Bodden
+* documentation
+  * _TI group_ working on documentation this week
+  * _CP group_ Anusha has been filling the documentation, drafting will be finished until Friday night
+
+suggestion by @kruegers: freeze the implementation at some point to be able to document it
+* _TI group_ freezing implementation on March 19th, to be able to fix minorities from March 12th, where the document will be send out, to March 19th
+
+### Presentation dry-run
+* will be held on March 26th, 10am in ZM 1-28
+* will include a motivation part (about 2 minutes)
+* will be less than 30 minutes in total
+
+### CP
+* @ahmed-bt implemented the jar file generator
+* @ahmed-bt has been implementing compilation of the Java classes given by the developer
+* minor bug-fixes
+* work on the final report
+* **this week**
+  * finish the documentation
+  * implement the SPI
+  * write test cases
+* @singh-tarandeep has implemented about 4 to 5 RCPTT test cases about the primitive integration that cover most parts of the UI
+
+### TI
+* @rthorat has been solving the issue in suggesting attributes in the XSL view
+* @abirke has been working on validation
+* @ravishaw has been writing UI test cases
+* @ravishaw Should the UI test cases test pages individually or rather complete sequences of the going through the wizard
+  * @kruegers test different sequences through the wizard in a way that as many "branches" that can be taken through the wizard are covered
+  * @kruegers this can be done by combining different scenarios each of which is quite complex about one of the pages and implements the minimum necessary in the other pages
+* @ravishaw questions can be reordered now
+* @kruegers sync with the UI group this week, please
+
+### UI
+* problems in merging with the master branch have been fixed
+* the ui branch is now corrupt, a new one has been established on _ui-group-new_
+* the "compare algorithms" view can now show the diff of two algorithms properly
+
 ## February 19th, 2018
 * Minute taker: @ravi
 * Absentees: @anusha, @stefan
