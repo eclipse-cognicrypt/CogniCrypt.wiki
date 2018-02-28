@@ -115,6 +115,45 @@ suggestion by @kruegers: freeze the implementation at some point to be able to d
 * Comparision of the algorithms completed. Thinking about highlighting the differences. 
 * Confusion about what Sarah expected from her filed issue.
 
+## January 25th, 2018
+* Minute taker: @ahmed-bt
+* Absentees: @singh-tarandeep
+
+## TI
+* Showed a demo 
+* In few weeks a user study will be conducted ( more probably at beginning of March ) 
+* End of the implementation will be end of February 
+* Changes will be done for the High-level questions part 
+* Thinking about a recovering system 
+* Documents: JavaDoc, Developer guidelines, Report(user study), presentation
+* RCPTT for the new high-level questions UI
+* @Stefan: Potential unit-test : xsl attack does it produces a valid xsl document or not ? same for clafer model
+* @Stefan: Labels on the checkboxes should be rephrased
+* @Lisa: Try to have less boxes  
+
+
+## CP
+* No improvements with the clafer model generation 
+* Java project: Get right methods 
+* XSL has not still been created 
+* Anusha + Taran working on the clafer, Ahmed works on the rest
+* @Stefan: have you considered user study ? does it make sense to it now ? (@ahmed-bt: If it is finished in time, why not) 
+* @Lisa: English level must be similar among all the wizards 
+* @Stefan: change keys to keysizes, and add a note to explain the two type of the keysizes
+* @ahmed-bt: not sure to finish everything in time by my own
+
+## UI
+* Trying to fix some bugs
+* Added a scale for the security level 
+* Best algorithm (according to the user's answer) page has been included
+* Info icon has been also added 
+* UI testing for next week
+* Changing the code preview 
+* improve readability of the instance 
+* a browser button will be added
+* @Stefan: Change algorithm to solution, add some note to explain the enabling and disabling of the checkbox on the advance mode page.
+* Will the CP group some ui-enhancements   
+
 ## January 15th, 2018
 * Minute taker: @sushmi
 * Absentees: @taran, @anusha, @abirke
