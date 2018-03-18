@@ -1,4 +1,30 @@
 # Weekly meeting
+## March 12th, 2018
+* Minute taker: @taran
+* No absentees
+### Announcement
+* Next week the meeting is at 10 am. 
+
+### Overall progress
+* Everyone worked on Documentation. 
+
+### TI
+* @ravishaw working on Unit testing.
+* @rthorat worked on Advance mode and adding Clafer feature task.
+* @abirke and @rthroat writing Javadocs. 
+
+### CP
+* @ahmed-bt work on java project and done user test cases.
+* @singh-tarandeep and @anusha completed the clafer part and working on documentation.
+
+### UI
+* Code provider part left.
+* In advance mode, character has label.
+* Working on unit testing.
+
+* @kruegers google the test coverage tool to check the testing coverage.
+* Make sure create one branch as soon, so it can review.
+* There is no need for developer guide for UI. For User Guide, check the CogniCrypt.
 
 ## February 26th, 2018
 * Minute taker: @abirke
