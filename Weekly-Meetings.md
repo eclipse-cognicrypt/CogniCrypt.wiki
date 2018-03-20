@@ -1,4 +1,36 @@
 # Weekly meeting
+
+## March 19th, 2018
+* Minute taker: @sushmi
+* Absentees: @ravi, @kreugers
+
+### Announcement
+* Deadline extended for Final report submission.
+* Presentation demo is on 26th March, 10 a.m.
+* Bring the notebook that was given during seminar phase for submission. You may get bonus points for making good use of the note. If you miss to bring the note on 26th, then it can be submitted on 29th.
+* Merge all sub-group branches.  
+
+### Feedback on final report
+* Maintain consistency (In user study and testing part).
+* Summarize the user study well. Ex: count number of participants.
+* Do not add citations in abstract.
+* Talk about the test coverage and flaky tests.
+* In future scope add the incomplete tasks and planned but not done tasks. 
+
+### TI
+* worked on test coverage.
+* small UI changes.
+* @abirke working on presentation. 
+
+### CP
+* worked on documentation.
+* test coverage completed.
+* writing test cases.
+
+### UI
+* worked on Unit testing.
+* Made to display Compare dialog as in eclipse. Have to display proper contents inside the comparison panels.
+
 ## March 12th, 2018
 * Minute taker: @taran
 * No absentees
