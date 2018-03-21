@@ -7,7 +7,7 @@
 ### Announcement
 * Deadline extended for Final report submission.
 * Presentation demo is on 26th March, 10 a.m.
-* Bring the notebook that was given during seminar phase for submission. You may get bonus points for making good use of the note. If you miss to bring the note on 26th, then it can be submitted on 29th.
+* Bring the notebook that was given during seminar phase for submission. You may get bonus points for making good use of the note. If you miss to bring the note on 26th, then it can be submitted *til* 29th.
 * Merge all sub-group branches.  
 
 ### Feedback on final report
