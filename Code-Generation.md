@@ -9,7 +9,7 @@ CogniCrypt's code generator can most easily be triggered by clicking the CogniCr
 
 When CogniCrypt launches, the following window pops up:
 
-[[https://github.com/CROSSINGTUD/CogniCrypt/blob/master/documentation/Images%20for%20Tutorial/03MainMenu.png|alt=CogniCrypt Main Menu]]
+[[https://github.com/CROSSINGTUD/CogniCrypt/blob/ananameezkv-patch-1/documentation/Images%20for%20Tutorial/algorithmSelectionPage_new.png|alt=CogniCrypt Main Menu]]
 
 Here, the user first has to select in the upper dropdown menu which project it wants CogniCrypt to generate the code into. The dropdown menu is populated with all Java projects in the workspace. If CogniCrypt was launched by means of the context menu, it auto-selects the respective project. Otherwise, CogniCrypt runs the heuristics sketched above.
 
