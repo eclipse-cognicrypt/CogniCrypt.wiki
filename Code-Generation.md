@@ -9,7 +9,7 @@ CogniCrypt's code generator can most easily be triggered by clicking the CogniCr
 
 When CogniCrypt launches, the following window pops up:
 
-[[https://github.com/CROSSINGTUD/CogniCrypt/blob/ananameezkv-patch-1/documentation/Images%20for%20Tutorial/algorithmSelectionPage_new.png|alt=CogniCrypt Main Menu]]
+[[https://github.com/CROSSINGTUD/CogniCrypt/blob/ananameezkv-patch-1/documentation/Images%20for%20Tutorial/taskSelectionPage_new.png|alt=CogniCrypt Main Menu]]
 
 Here, the user first has to select in the upper dropdown menu which project it wants CogniCrypt to generate the code into. The dropdown menu is populated with all Java projects in the workspace. If CogniCrypt was launched by means of the context menu, it auto-selects the respective project. Otherwise, CogniCrypt runs the heuristics sketched above.
 
@@ -28,7 +28,7 @@ When the user has answered all questions, CogniCrypt configures a number of solu
 
 If the user chooses to view other solutions, then a page, as shown in the screenshot below, appears on clicking ''Next''. These algorithm combinations and their variations are ordered by security in descending order, but they are all secure and also fulfill the constraints the user has specified through their answers on the previous page(s). Thus, the user may pick any of the proposed solutions by selecting it in the dropdown menu. CogniCrypt auto-selects the most secure solution (the one which is shown in the previous page) by default. When the user has chosen an algorithm combination from the dropdown, he can view its variations(if any) with the help of ''<'' and ''>'' buttons. The properties of the chosen variation is shown in the ''Instance Details'' panel. They can select a variation of the algorithm combination and hit ''Finish'', which prompts CogniCrypt to generate the solution under the chosen configuration into the user's project.
 
-[[https://github.com/CROSSINGTUD/CogniCrypt/blob/master/documentation/Images%20for%20Tutorial/05ConfigurationSelection.png|alt=Final Screen for Solution Selection]]
+[[https://github.com/CROSSINGTUD/CogniCrypt/blob/ananameezkv-patch-1/documentation/Images%20for%20Tutorial/algorithmSelectionPage_new.png|alt=Final Screen for Solution Selection]]
 
 # Integrating the Solution into the Application
 
