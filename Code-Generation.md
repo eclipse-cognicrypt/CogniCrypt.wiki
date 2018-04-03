@@ -20,7 +20,9 @@ The text box, below the second dropdown, shows a brief description of the task t
 # Configuring a Solution
 For each task, CogniCrypt asks the user a number of questions. These questions help CogniCrypt configure the solution it provides the user with in the end. For the task ''Encrypt Data Using a Secret Key''(hereafter referred to as Encryption Task), CogniCrypt needs the user to answer the questions shown in the following screenshots:
 
-[[https://github.com/CROSSINGTUD/CogniCrypt/blob/master/documentation/Images%20for%20Tutorial/04Questions.png|alt=Questions for Encryption Task]]
+[[https://github.com/CROSSINGTUD/CogniCrypt/blob/ananameezkv-patch-1/documentation/Images%20for%20Tutorial/questionnairePage_new.png|alt=Questions for Encryption Task]]
+
+[[https://github.com/CROSSINGTUD/CogniCrypt/blob/ananameezkv-patch-1/documentation/Images%20for%20Tutorial/questionnairePage2_new.png|alt=Questions for Encryption Task]]
 
 The first question relates to the required security level as stronger security often impedes the performance of a given solution. Question 2 allows for an easier key generation by giving the user of the generated solution the opportunity to provide a password from which the key is derived. If 'no' is selected, CogniCrypt generates code that employs the regular key generation mechanism of the JCA. If 'yes' is selected, then handling the key should be taken care of by the user himself. The consequence of selecting an answer is specified in the form of ''Note'', below the question. The third question, which appears in the next page, asks if the user has to encrypt large data regularly. The final question allows CogniCrypt's user to specify an input type for the encryption. The default data type are byte arrays. Should the user pick any other type, the generated code takes care of the type conversion for the user.
 
