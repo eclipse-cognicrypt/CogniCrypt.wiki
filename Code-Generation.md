@@ -39,6 +39,18 @@ of eclipse.
 
 [[https://github.com/CROSSINGTUD/CogniCrypt/blob/ananameezkv-patch-1/documentation/Images%20for%20Tutorial/codePreviewPage_new.png|alt=Final Screen for Solution Selection]]
 
+Further, there is also a new wizard that opens on clicking ''Compare Algorithms'' button. This allows the user to compare two algorithms of his choice. This wizard has two combo boxes and two corresponding panels to display the properties of the chosen algorithms. The properties of the selected solution will be displayed below the respective combo boxes.
+Initially, both the combo boxes have the first element selected by default. Since the selection in both combo
+boxes are same, a content proposal icon appears along with a description text, telling that the algorithm
+combinations selected in two combo boxes are identical. The message appears whenever the user’s choice in
+both combo boxes are same.
+If two different algorithm combinations are selected for comparison, then the properties that differ in their
+values will be highlighted in blue inside the StyledText. The comparison happens for each and every property
+of the chosen solutions.
+While the users compare their algorithms, the scroll bars will get added to the two StyledTexts, if the contents
+are too big to fit in the text boxes. These scroll bars are made to scroll in tandem, such that if the user moves
+the scroll bar of one text field, the other scroll bar also moves in a similar fashion.
+
 # Integrating the Solution into the Application
 
 For the each task, CogniCrypt generates two code artefacts. First, there is the actual implementation. It is always generated into a package called ''Crypto''. The encryption task is rather simple and merely comprises of one class as shown below. Other tasks might be more compley and require more code, though.
