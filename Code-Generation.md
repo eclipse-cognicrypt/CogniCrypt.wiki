@@ -30,6 +30,8 @@ The first question relates to the required security level as stronger security o
 
 When the user has answered all questions, CogniCrypt configures a number of solutions for them. But, the most secure solution is provided to the user as a default solution, as shown in the screenshot below. The preview of the code that will be newly generated is also shown in the same page. If the user has a Java file open, then the code gets generated into the same file. So, the preview also shows the newly generated method inside the user's Java file. If a file is not open then the preview of the new class, that gets created, is shown in the preview. If the user wants to view more algorithm combinations matching his requirements, then the check box below the code preview should be checked and the user can click ''Next''. If not, the user can click ''Finish'' to generate the code in his Java project.
 
+[[https://github.com/CROSSINGTUD/CogniCrypt/blob/ananameezkv-patch-1/documentation/Images%20for%20Tutorial/defaultAlgorithmPage_new.png|alt=Final Screen for Solution Selection]]
+
 If the user chooses to view other solutions, then a page, as shown in the screenshot below, appears on clicking ''Next''. These algorithm combinations and their variations are ordered by security in descending order, but they are all secure and also fulfill the constraints the user has specified through their answers on the previous page(s). Thus, the user may pick any of the proposed solutions by selecting it in the dropdown menu. CogniCrypt auto-selects the most secure solution (the one which is shown in the previous page) by default. When the user has chosen an algorithm combination from the dropdown, he can view its variations(if any) with the help of ''<'' and ''>'' buttons. The properties of the chosen variation is shown in the ''Instance Details'' panel. They can select a variation of the algorithm combination and hit ''Finish'', which prompts CogniCrypt to generate the solution under the chosen configuration into the user's project.
 
 [[https://github.com/CROSSINGTUD/CogniCrypt/blob/ananameezkv-patch-1/documentation/Images%20for%20Tutorial/algorithmSelectionPage_new.png|alt=Final Screen for Solution Selection]]
@@ -39,17 +41,9 @@ of eclipse.
 
 [[https://github.com/CROSSINGTUD/CogniCrypt/blob/ananameezkv-patch-1/documentation/Images%20for%20Tutorial/codePreviewPage_new.png|alt=Final Screen for Solution Selection]]
 
-Further, there is also a new wizard that opens on clicking ''Compare Algorithms'' button. This allows the user to compare two algorithms of his choice. This wizard has two combo boxes and two corresponding panels to display the properties of the chosen algorithms. The properties of the selected solution will be displayed below the respective combo boxes.
-Initially, both the combo boxes have the first element selected by default. Since the selection in both combo
-boxes are same, a content proposal icon appears along with a description text, telling that the algorithm
-combinations selected in two combo boxes are identical. The message appears whenever the user’s choice in
-both combo boxes are same.
-If two different algorithm combinations are selected for comparison, then the properties that differ in their
-values will be highlighted in blue inside the StyledText. The comparison happens for each and every property
-of the chosen solutions.
-While the users compare their algorithms, the scroll bars will get added to the two StyledTexts, if the contents
-are too big to fit in the text boxes. These scroll bars are made to scroll in tandem, such that if the user moves
-the scroll bar of one text field, the other scroll bar also moves in a similar fashion.
+Further, there is also a new wizard that opens on clicking ''Compare Algorithms'' button. This allows the user to compare two algorithms of his choice. This wizard has two combo boxes and two corresponding panels to display the properties of the chosen algorithms. Initially, both the combo boxes have the first element selected by default. Since the elements in the combo boxes are same, their properties will also be identical. If two different algorithm combinations are selected for comparison, then the properties that differ in their values will be highlighted. 
+
+[[https://github.com/CROSSINGTUD/CogniCrypt/blob/ananameezkv-patch-1/documentation/Images%20for%20Tutorial/compareAlgorithmPage_new.png|alt=Final Screen for Solution Selection]]
 
 # Integrating the Solution into the Application
 
