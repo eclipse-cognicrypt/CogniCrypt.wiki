@@ -1,4 +1,4 @@
-This tutorial explains how a user of CogniCrypt would interact with its code-analysis feature. Readers who are more interested in the technical details of the underlying static analysis are referred to the corresponding [Technical Report](https://arxiv.org/pdf/1710.00564) on the topic.
+This tutorial explains how a user of CogniCrypt would interact with its code-analysis feature. Readers who are more interested in the technical details of the underlying static analysis are referred to the corresponding [research paper](http://drops.dagstuhl.de/opus/volltexte/2018/9215/pdf/LIPIcs-ECOOP-2018-10.pdf). If you wish to run the analysis without setting up the Eclipse plugin, feel free to check out our artefact for the paper at [Dagstuhl Research Online Publication Server](http://drops.dagstuhl.de/opus/volltexte/2018/9237/pdf/DARTS-4-3-6.pdf) that allows you to execute the analysis within a docker container.
 
 # Misuse Detection
 
