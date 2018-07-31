@@ -1,3 +1,5 @@
+## NOTE: The project group SICS has ended in April 2018. None of the pages related to the project group are meant to be edited any further. They stay online for documentation purposes.
+
 # Minutes Weekly meetings
 * [[February 26th, 2018 |Weekly-Meetings#february-26th-2018]]
 * [[February 19th, 2018 |Weekly-Meetings#february-19th-2018]]
