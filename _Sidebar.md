@@ -2,5 +2,7 @@
 * [[Tutorial|Tutorial]]
   * [[Generation of Secure Usage Examples|Code-Generation]]
   * [[Detection of Misuses of Cryptographic APIs|Code-Analysis]]
+  * [[Usage of Shippable CI|Shippable-CI]]
+  * [[Usage of Maven|Maven]]
 * [[Project Groups SICS|Project-Group---SICS-17-18]]
   * [[Meetings|Weekly-Meetings]]
