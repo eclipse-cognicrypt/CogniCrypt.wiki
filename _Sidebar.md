@@ -4,5 +4,6 @@
   * [[Detection of Misuses of Cryptographic APIs|Code-Analysis]]
   * [[Usage of Shippable CI|Shippable-CI]]
   * [[Usage of Maven|Maven]]
+  * [[How to install CogniCrypt|CogniCrypt-Installation-Tutorial]]
 * [[Project Groups SICS|Project-Group---SICS-17-18]]
   * [[Meetings|Weekly-Meetings]]
