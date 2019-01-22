@@ -5,3 +5,5 @@ CogniCrypt comprises of two features to assist in the usage of cryptographic API
 The explanation of the tools and processes that are used to implement and run the continuous integration of CogniCrypt is very important, besides its functionalities exlpained in the two links above. Shippable is used for the continuous integration of CogniCrypt. It is a DevOps Assembly Lines Platform that helps developers and DevOps teams achieve CI/CD and make software releases frequent, predictable, and error-free. Besides Shippable CI, CogniCrypt also uses Maven. Maven is a build automation tool used primarily for Java projects. Since CogniCrypt is written in Java, Maven is the perfect build tool for it. For more details on how to use both tools, please refer to the following tutorial pages:
 * [[Usage of Shippable CI|Shippable-CI]]
 * [[Usage of Maven|Maven]]
+
+In order to install CogniCrypt in Eclipse IDE, click [[here|CogniCrypt-Installation-Tutorial]] and follow the tutorial.
