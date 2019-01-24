@@ -1,4 +1,4 @@
-In order to install CogniCrypt in Eclipse IDE, click [[here|CogniCrypt-Installation-Tutorial]] and follow the tutorial. <br>
+_In order to install CogniCrypt in Eclipse IDE, click [[here|CogniCrypt-Installation-Tutorial]] and follow the tutorial._<br> <br>
 CogniCrypt comprises of two features to assist in the usage of cryptographic APIs. Firstly, it can generate code wrappers around cryptographic APIs that implement programming tasks involving cryptography. Currently, CogniCrypt supports code generation for six tasks. Furthermore, CogniCrypt also employs a suite of static code analyses that are constantly running in the background and checking for misuses of cryptographic APIs. Thanks to its tight integration with Eclipse, developers are being alerted of misuses by means of regular Eclipse error markers. For more details on how to use both features, please refer to these tutorial pages:
 * [[Generator for Code Examples for Cryptographic APIs|Code-Generation]]
 * [[Analysis for Misuses of Cryptographic APIs|Code-Analysis]]
