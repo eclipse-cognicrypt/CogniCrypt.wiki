@@ -30,7 +30,7 @@ A new window with install details is presented and shows the features that will 
 The next window displays the licenses. After reviewing them, click on the radio button **I accept the terms of the license agreements** and then hit **Next >** <br><br>
 [[https://github.com/enriozuni/CogniCrypt/blob/master/documentation/Images%20for%20Tutorial/CogniCrypt_AcceptTermsAndConditions.png|alt=CogniCrypt_AcceptLicenses Seventh Step]]
 
-### Step 9
+### Step 8
 A dialog box appears and asks if Eclipse should be restarted in order to apply the changes made. Click on **Restart Now** <br><br>
 [[https://github.com/enriozuni/CogniCrypt/blob/master/documentation/Images%20for%20Tutorial/CogniCrypt_FinishInstall.png|alt=CogniCrypt_RestartEclipse Eighth Step]]
 
