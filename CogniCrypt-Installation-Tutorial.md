@@ -3,7 +3,7 @@ This is a short tutorial that shows how to install CogniCrypt to Eclipse. It exp
 ### Step 1 
 Copy the the link of CogniCrypt in the Eclipse Update site
 ```
-https://download.eclipse.org/cognicrypt/release/stable
+https://download.eclipse.org/cognicrypt/stable
 ```
 
 ### Step 2
